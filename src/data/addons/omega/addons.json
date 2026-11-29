@@ -937,10 +937,10 @@
     "description": "This addon allows Kodi to read content from a Super Audio CD ISO image.\n\nSuper Audio CD (SACD) is a read-only optical disc format for audio storage, introduced in 1999, developed jointly by Sony and Philips Electronics to be the successor to the Compact Disc.\n\nThe SACD format offers more audio channels (e.g. surround sound), a higher bit rate, and longer playing time than a conventional CD.",
     "size": "493KB",
     "lastupdate": "2025-01-24T02:42:34.383Z",
-    "downloads": 426003,
+    "downloads": 426227,
     "icon": "/images/addons/omega/audiodecoder.sacd/icon.png",
     "snippet": "Super Audio CD ISO image",
-    "prevyeardl": 425779
+    "prevyeardl": 426003
   },
   {
     "id": "audiodecoder.sidplay",
@@ -1919,10 +1919,10 @@
     ],
     "size": "429KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1138075,
+    "downloads": 1140031,
     "icon": "/images/addons/omega/context.embuary.info/resources/icon.png",
     "snippet": "Open Embuary Info dialog from context menu",
-    "prevyeardl": 1136119
+    "prevyeardl": 1138075
   },
   {
     "id": "context.item.extras",
@@ -1989,10 +1989,10 @@
     ],
     "size": "519KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 924038,
+    "downloads": 925577,
     "icon": "/images/addons/omega/context.item.extras/icon.png",
     "snippet": "View extras and special features",
-    "prevyeardl": 922499
+    "prevyeardl": 924038
   },
   {
     "id": "context.trakt.addtowatchlist",
@@ -2035,10 +2035,10 @@
     ],
     "size": "35KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 642024,
+    "downloads": 643107,
     "icon": "/images/addons/omega/context.trakt.addtowatchlist/icon.png",
     "snippet": "Add Trakt add to watchlist button to context menu in video library",
-    "prevyeardl": 640941
+    "prevyeardl": 642024
   },
   {
     "id": "context.trakt.contextmenu",
@@ -2080,10 +2080,10 @@
     ],
     "size": "35KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 732626,
+    "downloads": 733956,
     "icon": "/images/addons/omega/context.trakt.contextmenu/icon.png",
     "snippet": "Adds a Trakt contextmenu button to context menu in your videolibrary",
-    "prevyeardl": 731296
+    "prevyeardl": 732626
   },
   {
     "id": "context.trakt.rate",
@@ -2126,10 +2126,10 @@
     ],
     "size": "47KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 497539,
+    "downloads": 498394,
     "icon": "/images/addons/omega/context.trakt.rate/icon.png",
     "snippet": "Add Trakt rating button to context menu in library",
-    "prevyeardl": 496684
+    "prevyeardl": 497539
   },
   {
     "id": "context.trakt.watched",
@@ -2171,10 +2171,10 @@
     ],
     "size": "46KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 560825,
+    "downloads": 561783,
     "icon": "/images/addons/omega/context.trakt.watched/icon.png",
     "snippet": "Add Trakt watched button to context menu in library",
-    "prevyeardl": 559867
+    "prevyeardl": 560825
   },
   {
     "id": "game.controller.3do",
@@ -3963,10 +3963,10 @@
     "description": "A standard mouse with two buttons and a middle wheel.",
     "size": "470KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6657058,
+    "downloads": 6677281,
     "icon": "/images/addons/omega/game.controller.mouse/resources/icon.png",
     "snippet": "Computer Mouse",
-    "prevyeardl": 6636835
+    "prevyeardl": 6657058
   },
   {
     "id": "game.controller.msx.joystick",
@@ -9453,10 +9453,10 @@
     "description": "DAPHNE is a multi-arcade LaserDisc emulator that lets one play the original LaserDisc version on a PC.",
     "size": "1791KB",
     "lastupdate": "2026-08-26T03:02:11.159Z",
-    "downloads": 12719,
+    "downloads": 12837,
     "icon": "/images/addons/omega/game.libretro.daphne/resources/icon.png",
     "snippet": "Arcade (Daphne)",
-    "prevyeardl": 12601
+    "prevyeardl": 12719
   },
   {
     "id": "game.libretro.desmume",
@@ -9739,7 +9739,7 @@
     "nochangelog": "true",
     "size": "6113KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 17619,
+    "downloads": 17655,
     "icons": [
       {
         "remotepath": "",
@@ -9748,7 +9748,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Nintendo - GameCube / Wii (Dolphin) 1a7d1bc8",
-    "prevyeardl": 17583
+    "prevyeardl": 17619
   },
   {
     "id": "game.libretro.dosbox",
@@ -12134,10 +12134,10 @@
     "description": "HBMAME stands for Home Brew MAME. It is an emulator of homebrew and hacked games for arcade hardware.",
     "size": "24933KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 14929,
+    "downloads": 14959,
     "icon": "/images/addons/omega/game.libretro.hbmame/resources/icon.png",
     "snippet": "Arcade (HBMAME) 0.220",
-    "prevyeardl": 14899
+    "prevyeardl": 14929
   },
   {
     "id": "game.libretro.lutro",
@@ -12602,7 +12602,7 @@
     "nochangelog": "true",
     "size": "27154KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 13265,
+    "downloads": 13292,
     "icons": [
       {
         "remotepath": "",
@@ -12611,7 +12611,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Arcade (MAME 2014) 0.159",
-    "prevyeardl": 13238
+    "prevyeardl": 13265
   },
   {
     "id": "game.libretro.mame2015",
@@ -12651,7 +12651,7 @@
     "nochangelog": "true",
     "size": "27155KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 14759,
+    "downloads": 14789,
     "icons": [
       {
         "remotepath": "",
@@ -12660,7 +12660,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Arcade (MAME 2015) 0.160",
-    "prevyeardl": 14729
+    "prevyeardl": 14759
   },
   {
     "id": "game.libretro.melonds",
@@ -15234,11 +15234,11 @@
     "lifecyclestate": "This add-on has been renamed from Reicast to Flycast.",
     "size": "1090KB",
     "lastupdate": "2025-01-24T02:42:34.383Z",
-    "downloads": 66430,
+    "downloads": 66511,
     "icon": "/images/addons/omega/game.libretro.reicast/resources/icon.png",
     "snippet": "Sega - Dreamcast/Naomi (Flycast)",
     "disclaimer": "The Reicast team is not connected or affiliated with any mentioned company in any way. The opinions of the Reicast team do not reflect the views of the various companies mentioned here. Companies and all products pertaining to that company are trademarks of that company. Please contact that company for trademark and copyright information.",
-    "prevyeardl": 66349
+    "prevyeardl": 66430
   },
   {
     "id": "game.libretro.reminiscence",
@@ -15371,13 +15371,13 @@
     "description": "Remote Joy allows the user to stream the PSP screen to their computer.\n\nSupported files: .exe",
     "size": "131KB",
     "lastupdate": "2026-05-11T03:10:53.389Z",
-    "downloads": 52876,
+    "downloads": 52962,
     "icon": "/images/addons/omega/game.libretro.remotejoy/resources/icon.png",
     "snippet": "PSP RemotePlay (RemoteJoy)",
     "noicon": "true",
     "nofanart": "true",
     "nochangelog": "true",
-    "prevyeardl": 52790
+    "prevyeardl": 52876
   },
   {
     "id": "game.libretro.retro8",
@@ -19163,7 +19163,7 @@
     "nofanart": "true",
     "size": "55KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 664376,
+    "downloads": 665505,
     "icons": [
       {
         "remotepath": "",
@@ -19171,7 +19171,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 663247
+    "prevyeardl": 664376
   },
   {
     "id": "metadata.albums.xiami.com",
@@ -19208,7 +19208,7 @@
     "nochangelog": "true",
     "size": "5KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 424293,
+    "downloads": 425041,
     "icons": [
       {
         "remotepath": "",
@@ -19216,7 +19216,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 423545
+    "prevyeardl": 424293
   },
   {
     "id": "metadata.artists.theaudiodb.com",
@@ -19253,7 +19253,7 @@
     "nofanart": "true",
     "size": "91KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 574686,
+    "downloads": 575674,
     "icons": [
       {
         "remotepath": "",
@@ -19261,7 +19261,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 573698
+    "prevyeardl": 574686
   },
   {
     "id": "metadata.artists.universal",
@@ -19348,7 +19348,7 @@
     "nochangelog": "true",
     "size": "6KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 357180,
+    "downloads": 357827,
     "icons": [
       {
         "remotepath": "",
@@ -19356,7 +19356,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 356533
+    "prevyeardl": 357180
   },
   {
     "id": "metadata.atmovies.com.tw",
@@ -19396,7 +19396,7 @@
     "nofanart": "true",
     "size": "71KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 979600,
+    "downloads": 981291,
     "icons": [
       {
         "remotepath": "",
@@ -19404,7 +19404,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 977909
+    "prevyeardl": 979600
   },
   {
     "id": "metadata.common.allmusic.com",
@@ -19439,7 +19439,7 @@
     "nochangelog": "true",
     "size": "8KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 255129,
+    "downloads": 255608,
     "icons": [
       {
         "remotepath": "",
@@ -19447,7 +19447,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 254650
+    "prevyeardl": 255129
   },
   {
     "id": "metadata.common.fanart.tv",
@@ -19568,7 +19568,7 @@
     "nochangelog": "true",
     "size": "2KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 13783,
+    "downloads": 13811,
     "icons": [
       {
         "remotepath": "",
@@ -19576,7 +19576,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 13755
+    "prevyeardl": 13783
   },
   {
     "id": "metadata.common.musicbrainz.org",
@@ -19611,7 +19611,7 @@
     "nochangelog": "true",
     "size": "9KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 178188,
+    "downloads": 178541,
     "icons": [
       {
         "remotepath": "",
@@ -19619,7 +19619,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 177835
+    "prevyeardl": 178188
   },
   {
     "id": "metadata.common.ofdb.de",
@@ -19659,7 +19659,7 @@
     "nofanart": "true",
     "size": "1KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1302742,
+    "downloads": 1307004,
     "icons": [
       {
         "remotepath": "",
@@ -19667,7 +19667,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1298480
+    "prevyeardl": 1302742
   },
   {
     "id": "metadata.common.omdbapi.com",
@@ -19702,7 +19702,7 @@
     "nofanart": "true",
     "size": "14KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2727767,
+    "downloads": 2732008,
     "icons": [
       {
         "remotepath": "",
@@ -19710,7 +19710,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 2723526
+    "prevyeardl": 2727767
   },
   {
     "id": "metadata.common.theaudiodb.com",
@@ -19745,7 +19745,7 @@
     "nochangelog": "true",
     "size": "10KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 229127,
+    "downloads": 229581,
     "icons": [
       {
         "remotepath": "",
@@ -19753,7 +19753,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 228673
+    "prevyeardl": 229127
   },
   {
     "id": "metadata.common.themoviedb.org",
@@ -19788,7 +19788,7 @@
     "nochangelog": "true",
     "size": "10KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 11671772,
+    "downloads": 11691053,
     "icons": [
       {
         "remotepath": "",
@@ -19796,7 +19796,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 11652491
+    "prevyeardl": 11671772
   },
   {
     "id": "metadata.douban.com",
@@ -19832,7 +19832,7 @@
     "nofanart": "true",
     "size": "6KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1083628,
+    "downloads": 1085776,
     "icons": [
       {
         "remotepath": "",
@@ -19840,7 +19840,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1081480
+    "prevyeardl": 1083628
   },
   {
     "id": "metadata.generic.albums",
@@ -19994,10 +19994,10 @@
     "news": "- 1.0.11: Turn on reuselanguageinvoker",
     "size": "564KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1976013,
+    "downloads": 1979155,
     "icon": "/images/addons/omega/metadata.movies.thetvdb.com.v4.python/media/icon.png",
     "snippet": "Fetch TV show and Movie metadata from TheTVDB.com",
-    "prevyeardl": 1972871
+    "prevyeardl": 1976013
   },
   {
     "id": "metadata.mtime.com",
@@ -20032,7 +20032,7 @@
     "nofanart": "true",
     "size": "31KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 783374,
+    "downloads": 784811,
     "icons": [
       {
         "remotepath": "",
@@ -20040,7 +20040,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 781937
+    "prevyeardl": 783374
   },
   {
     "id": "metadata.musicvideos.python",
@@ -20154,9 +20154,9 @@
     "source": "https://github.com/zag2me/metadata.musicvideos.theaudiodb.com",
     "size": "430KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 933572,
+    "downloads": 935148,
     "icon": "/images/addons/omega/metadata.musicvideos.theaudiodb.com/icon.png",
-    "prevyeardl": 931996
+    "prevyeardl": 933572
   },
   {
     "id": "metadata.themoviedb.org.python",
@@ -20249,10 +20249,10 @@
     "lifecyclestate": "Deprecated API",
     "size": "83KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2853073,
+    "downloads": 2859376,
     "icon": "/images/addons/omega/metadata.tvdb.com.python/icon.png",
     "snippet": "Fetch TV show metadata from TheTVDB.com",
-    "prevyeardl": 2846770
+    "prevyeardl": 2853073
   },
   {
     "id": "metadata.tvmaze",
@@ -20429,10 +20429,10 @@
     "description": "The Sports Database is an open, crowd-sourced database of sports artwork and metadata.",
     "size": "1200KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 845330,
+    "downloads": 846713,
     "icon": "/images/addons/omega/metadata.tvshows.thesportsdb.python/resources/icon.png",
     "snippet": "Fetch sports event metadata from thesportsdb.com",
-    "prevyeardl": 843947
+    "prevyeardl": 845330
   },
   {
     "id": "metadata.tvshows.thetvdb.com.v4.python",
@@ -20490,10 +20490,10 @@
     "news": "- 1.1.6: Use artworks data for season posters instead of season image",
     "size": "565KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6532672,
+    "downloads": 6548317,
     "icon": "/images/addons/omega/metadata.tvshows.thetvdb.com.v4.python/media/icon.png",
     "snippet": "Fetch TV show metadata from TheTVDB.com",
-    "prevyeardl": 6517027
+    "prevyeardl": 6532672
   },
   {
     "id": "peripheral.joystick",
@@ -20683,10 +20683,10 @@
     ],
     "size": "191KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 360465,
+    "downloads": 360961,
     "icon": "/images/addons/omega/plugin.audio.arteconcert/resources/icon.png",
     "snippet": "This add-on allows access to the concert section of the French/German broadcaster Arte.",
-    "prevyeardl": 359969
+    "prevyeardl": 360465
   },
   {
     "id": "plugin.audio.audiobookshelf",
@@ -20990,10 +20990,10 @@
     ],
     "size": "221KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 177279,
+    "downloads": 177448,
     "icon": "/images/addons/omega/plugin.audio.cbcradio/resources/icon.png",
     "snippet": "CBC Radio",
-    "prevyeardl": 177110
+    "prevyeardl": 177279
   },
   {
     "id": "plugin.audio.classicalradio",
@@ -21127,9 +21127,9 @@
     ],
     "size": "1939KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 136770,
+    "downloads": 136866,
     "icon": "/images/addons/omega/plugin.audio.deutschlandfunk/resources/assets/icon.png",
-    "prevyeardl": 136674
+    "prevyeardl": 136770
   },
   {
     "id": "plugin.audio.difm",
@@ -21270,10 +21270,10 @@
     ],
     "size": "659KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 195894,
+    "downloads": 196179,
     "icon": "/images/addons/omega/plugin.audio.eco99music/resources/media/icon.png",
     "snippet": "Thousands of premium music playlists for any mood, activity and time!",
-    "prevyeardl": 195609
+    "prevyeardl": 195894
   },
   {
     "id": "plugin.audio.ilovemusic",
@@ -21402,10 +21402,10 @@
     ],
     "size": "1295KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 174966,
+    "downloads": 175235,
     "icon": "/images/addons/omega/plugin.audio.indigitube/resources/icon.png",
     "snippet": "Unofficial plugin for indigiTUBE: the Australian national media platform by and for First Nations people.",
-    "prevyeardl": 174697
+    "prevyeardl": 174966
   },
   {
     "id": "plugin.audio.intergalacticfm",
@@ -21619,11 +21619,11 @@
     ],
     "size": "4093KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 107746,
+    "downloads": 107944,
     "icon": "/images/addons/omega/plugin.audio.kvartal/resources/icon.png",
     "description": "Swedish online journal publishing podcasts and articles with a focus on public affair journalism.",
     "snippet": "Swedish online journal publishing podcasts and articles with a focus on public affair journalism.",
-    "prevyeardl": 107548
+    "prevyeardl": 107746
   },
   {
     "id": "plugin.audio.kxmxpxtx.bandcamp",
@@ -21763,10 +21763,10 @@
     "reuselanguageinvoker": "true",
     "size": "163KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 429722,
+    "downloads": 430367,
     "icon": "/images/addons/omega/plugin.audio.mixcloud/resources/icon.png",
     "snippet": "KODI plugin for Mixcloud",
-    "prevyeardl": 429077
+    "prevyeardl": 429722
   },
   {
     "id": "plugin.audio.podcasts",
@@ -21920,10 +21920,10 @@
     "news": "Version 2.0.0 (01-OCT-2020)\n\t\t\t\t[*] Python3 used for matrix\t\t\t\n\t\t\t\t[*] Spreaker podcast section optimalisation\n\t\t\tVersion 3.0.0 (01-NOV-2020) \n\t\t\t\t[*] Rewrite based on current Kodi guidelines\n\t\t\t\t[*] Removed screenshots\n\t\t\tVersion 3.0.1 (02-NOV-2020)\n\t\t\t\t[*] Removed static strings from API\n\t\t\t\t[*] Dynamic Streaming and podcast urls\n\t\t\t\t[*] Replaced eval function for static function calls\n\t\t\tVersion 3.0.2 (04-NOV-2020)\n\t\t\t\t[*] Commit to matrix branch\n\t\t\tVersion 3.0.3 (08-10-2021)\n\t\t\t\t[*] made a single commit\n\t\t\tVersion 3.0.4 (13-10-2021)\n\t\t\t\t[*] stream and podcast urls from settings.xml\n\t\t",
     "size": "133KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 274443,
+    "downloads": 274841,
     "icon": "/images/addons/omega/plugin.audio.pureradio/resources/icon.png",
     "snippet": "Pureradio.One stream and podcast",
-    "prevyeardl": 274045
+    "prevyeardl": 274443
   },
   {
     "id": "plugin.audio.radiobrowser",
@@ -22156,10 +22156,10 @@
     "news": "Fix API",
     "size": "223KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 261800,
+    "downloads": 262143,
     "icon": "/images/addons/omega/plugin.audio.radiorecord/resources/icon.png",
     "snippet": "Radio Record",
-    "prevyeardl": 261457
+    "prevyeardl": 261800
   },
   {
     "id": "plugin.audio.radiothek",
@@ -22212,10 +22212,10 @@
     ],
     "size": "126KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 139087,
+    "downloads": 139295,
     "icon": "/images/addons/omega/plugin.audio.radiothek/icon.png",
     "snippet": "ORF Radiothek - Radio Streaming",
-    "prevyeardl": 138879
+    "prevyeardl": 139087
   },
   {
     "id": "plugin.audio.radiotunes",
@@ -22331,10 +22331,10 @@
     ],
     "size": "124KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 105006,
+    "downloads": 105171,
     "icon": "/images/addons/omega/plugin.audio.rne/icon.png",
     "snippet": "Listen to all the podcast from RNE.",
-    "prevyeardl": 104841
+    "prevyeardl": 105006
   },
   {
     "id": "plugin.audio.rockradio",
@@ -22460,10 +22460,10 @@
     ],
     "size": "160KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 778766,
+    "downloads": 779839,
     "icon": "/images/addons/omega/plugin.audio.shoutcast/icon.png",
     "snippet": "more than 50.000 free internet radio stations",
-    "prevyeardl": 777693
+    "prevyeardl": 778766
   },
   {
     "id": "plugin.audio.somafm",
@@ -22519,10 +22519,10 @@
     ],
     "size": "649KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 289505,
+    "downloads": 289895,
     "icon": "/images/addons/omega/plugin.audio.somafm/icon.png",
     "snippet": "Listener supported radio",
-    "prevyeardl": 289115
+    "prevyeardl": 289505
   },
   {
     "id": "plugin.audio.soundcloud",
@@ -22641,10 +22641,10 @@
     ],
     "size": "75KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 104872,
+    "downloads": 105041,
     "icon": "/images/addons/omega/plugin.audio.sverigesradio/icon.png",
     "snippet": "Swedish National Radio (Sveriges Radio)",
-    "prevyeardl": 104703
+    "prevyeardl": 104872
   },
   {
     "id": "plugin.audio.theaudiodb.helper",
@@ -22856,10 +22856,10 @@
     "reuselanguageinvoker": "true",
     "size": "325KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 161314,
+    "downloads": 161528,
     "icon": "/images/addons/omega/plugin.audio.vrt.radio/resources/media/icon.png",
     "snippet": "Listen to VRT Radio streams",
-    "prevyeardl": 161100
+    "prevyeardl": 161314
   },
   {
     "id": "plugin.audio.wdr3konzert",
@@ -22917,10 +22917,10 @@
     ],
     "size": "214KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 133521,
+    "downloads": 133725,
     "icon": "/images/addons/omega/plugin.audio.wdr3konzert/resources/icon.png",
     "snippet": "Play concert content from the German tv broadcaster \"WDR3\".",
-    "prevyeardl": 133317
+    "prevyeardl": 133521
   },
   {
     "id": "plugin.audio.wdraudiothek",
@@ -22978,10 +22978,10 @@
     ],
     "size": "213KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 149047,
+    "downloads": 149261,
     "icon": "/images/addons/omega/plugin.audio.wdraudiothek/resources/icon.png",
     "snippet": "Play audio content from the German tv broadcaster \"WDR\".",
-    "prevyeardl": 148833
+    "prevyeardl": 149047
   },
   {
     "id": "plugin.audio.wdrrockpalast",
@@ -23039,10 +23039,10 @@
     ],
     "size": "145KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 170838,
+    "downloads": 171073,
     "icon": "/images/addons/omega/plugin.audio.wdrrockpalast/resources/icon.png",
     "snippet": "This add-on lists all videos of the WDR Rockpalast.",
-    "prevyeardl": 170603
+    "prevyeardl": 170838
   },
   {
     "id": "plugin.audio.zenradio",
@@ -23485,10 +23485,10 @@
     ],
     "size": "809KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 427620,
+    "downloads": 428329,
     "icon": "/images/addons/omega/plugin.image.bancasapo/resources/images/icon.png",
     "snippet": "Daily portuguese newspapper covers in Kodi",
-    "prevyeardl": 426911
+    "prevyeardl": 427620
   },
   {
     "id": "plugin.image.dumpert",
@@ -23668,10 +23668,10 @@
     "description": "Create and edit custom library nodes.",
     "size": "168KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4078152,
+    "downloads": 4083437,
     "icon": "/images/addons/omega/plugin.library.node.editor/icon.png",
     "snippet": "Manage custom library nodes.",
-    "prevyeardl": 4072867
+    "prevyeardl": 4078152
   },
   {
     "id": "plugin.onedrive",
@@ -23800,10 +23800,10 @@
     "news": "v2.0.0 (2022-09-14)\n      CONTAINS BREAKING CHANGES. WILL REMOVE SAVED ACCOUNTS.\n      - Changed sign-in server to photos-kodi-login.onrender.com\n      - Client credentials must be entered in the settings to use the addon\n      Note: I will update the addon if I find a way to simplify the login procedure \n    ",
     "size": "207KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 757621,
+    "downloads": 758904,
     "icon": "/images/addons/omega/plugin.picture.googlephotos/icon.png",
     "snippet": "View Google Photos on Kodi!",
-    "prevyeardl": 756338
+    "prevyeardl": 757621
   },
   {
     "id": "plugin.program.AML",
@@ -23907,10 +23907,10 @@
     "news": "See changelog.txt file in https://github.com/Wintermute0110/plugin.program.AML.dev/ for information about the latest release.",
     "size": "14209KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2241743,
+    "downloads": 2244728,
     "icon": "/images/addons/omega/plugin.program.aml/media/icon.png",
     "snippet": "Kodi meets MAME!",
-    "prevyeardl": 2238758
+    "prevyeardl": 2241743
   },
   {
     "id": "plugin.program.autocompletion",
@@ -23987,10 +23987,10 @@
     ],
     "size": "325KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6749461,
+    "downloads": 6761723,
     "icon": "/images/addons/omega/plugin.program.autocompletion/resources/icon.png",
     "snippet": "AutoCompletion for the virtual keyboard (needs skin support)",
-    "prevyeardl": 6737199
+    "prevyeardl": 6749461
   },
   {
     "id": "plugin.program.mceremote",
@@ -24039,10 +24039,10 @@
     ],
     "size": "241KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 70136,
+    "downloads": 70257,
     "icon": "/images/addons/omega/plugin.program.mceremote/resources/icon.png",
     "snippet": "MCE Remote configuration",
-    "prevyeardl": 70015
+    "prevyeardl": 70136
   },
   {
     "id": "plugin.program.smartplaylist.generator",
@@ -24234,10 +24234,10 @@
     ],
     "size": "210KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1427352,
+    "downloads": 1429250,
     "icon": "/images/addons/omega/plugin.video.3satmediathek/resources/icon.png",
     "snippet": "Videos from the 3sat Mediathek.",
-    "prevyeardl": 1425454
+    "prevyeardl": 1427352
   },
   {
     "id": "plugin.video.ahltv",
@@ -24296,10 +24296,10 @@
     "source": "https://github.com/sobralik/plugin.video.ahltv",
     "size": "956KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 733318,
+    "downloads": 734466,
     "icon": "/images/addons/omega/plugin.video.ahltv/icon.png",
     "snippet": "AHLTV",
-    "prevyeardl": 732170
+    "prevyeardl": 733318
   },
   {
     "id": "plugin.video.archive.org",
@@ -24515,10 +24515,10 @@
     ],
     "size": "274KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1059927,
+    "downloads": 1061287,
     "icon": "/images/addons/omega/plugin.video.ardmediathek_de/resources/icon.png",
     "snippet": "Watch videos on demand from the ARD Mediathek.",
-    "prevyeardl": 1058567
+    "prevyeardl": 1059927
   },
   {
     "id": "plugin.video.arloview",
@@ -24580,10 +24580,10 @@
     ],
     "size": "1285KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 484994,
+    "downloads": 485775,
     "icon": "/images/addons/omega/plugin.video.arloview/resources/icon.png",
     "snippet": "Stream your Arlo cameras in Kodi",
-    "prevyeardl": 484213
+    "prevyeardl": 484994
   },
   {
     "id": "plugin.video.artemediathek",
@@ -24641,10 +24641,10 @@
     ],
     "size": "35KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 782215,
+    "downloads": 783170,
     "icon": "/images/addons/omega/plugin.video.artemediathek/resources/icon.png",
     "snippet": "This add-on allows access to the French/German broadcaster Arte.",
-    "prevyeardl": 781260
+    "prevyeardl": 782215
   },
   {
     "id": "plugin.video.arteplussept",
@@ -24785,10 +24785,10 @@
     ],
     "size": "39KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4305234,
+    "downloads": 4309746,
     "icon": "/images/addons/omega/plugin.video.aswim/resources/icon.png",
     "snippet": "Adult Swim",
-    "prevyeardl": 4300722
+    "prevyeardl": 4305234
   },
   {
     "id": "plugin.video.brmediathek",
@@ -24846,10 +24846,10 @@
     ],
     "size": "210KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 542620,
+    "downloads": 543373,
     "icon": "/images/addons/omega/plugin.video.brmediathek/resources/icon.png",
     "snippet": "This is an add-on for the BR Mediathek.",
-    "prevyeardl": 541867
+    "prevyeardl": 542620
   },
   {
     "id": "plugin.video.buzzr",
@@ -24908,10 +24908,10 @@
     ],
     "size": "287KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 588951,
+    "downloads": 589757,
     "icon": "/images/addons/omega/plugin.video.buzzr/resources/icon.png",
     "snippet": "BUZZR Live",
-    "prevyeardl": 588145
+    "prevyeardl": 588951
   },
   {
     "id": "plugin.video.canaldigitaal.nl",
@@ -24968,10 +24968,10 @@
     "reuselanguageinvoker": "true",
     "size": "521KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 718904,
+    "downloads": 719532,
     "icon": "/images/addons/omega/plugin.video.canaldigitaal.nl/resources/icon.png",
     "snippet": "Watch Live TV and on-demand TV with your Canal Digitaal subscription.",
-    "prevyeardl": 718276
+    "prevyeardl": 718904
   },
   {
     "id": "plugin.video.catchuptvandmore",
@@ -25269,10 +25269,10 @@
     ],
     "size": "253KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 375462,
+    "downloads": 375959,
     "icon": "/images/addons/omega/plugin.video.cbcnews/resources/icon.png",
     "snippet": "CBC.ca News",
-    "prevyeardl": 374965
+    "prevyeardl": 375462
   },
   {
     "id": "plugin.video.cbcolympics",
@@ -25479,10 +25479,10 @@
     "description": "Watch your favorite programs on Kodi. Channels delivers a unified experience across all your TVs, devices, and streaming platforms.",
     "size": "2743KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 903288,
+    "downloads": 903971,
     "icon": "/images/addons/omega/plugin.video.channelsdvr/resources/images/icon.png",
     "snippet": "Live TV, everywhere",
-    "prevyeardl": 902605
+    "prevyeardl": 903288
   },
   {
     "id": "plugin.video.charge",
@@ -25541,10 +25541,10 @@
     ],
     "size": "85KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1222870,
+    "downloads": 1224599,
     "icon": "/images/addons/omega/plugin.video.charge/resources/icon.png",
     "snippet": "Charge! TV Live",
-    "prevyeardl": 1221141
+    "prevyeardl": 1222870
   },
   {
     "id": "plugin.video.cinear",
@@ -25618,10 +25618,10 @@
     "news": "Updated to Python 3",
     "size": "321KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1148187,
+    "downloads": 1149735,
     "icon": "/images/addons/omega/plugin.video.cinear/resources/icon.png",
     "snippet": "CINE.AR PLAY",
-    "prevyeardl": 1146639
+    "prevyeardl": 1148187
   },
   {
     "id": "plugin.video.cinetree",
@@ -25800,10 +25800,10 @@
     ],
     "size": "258KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 976551,
+    "downloads": 977875,
     "icon": "/images/addons/omega/plugin.video.comettv/resources/icon.png",
     "snippet": "Comet TV Live",
-    "prevyeardl": 975227
+    "prevyeardl": 976551
   },
   {
     "id": "plugin.video.comingsoon.it",
@@ -25855,10 +25855,10 @@
     ],
     "size": "81KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 435181,
+    "downloads": 435883,
     "icon": "/images/addons/omega/plugin.video.comingsoon.it/resources/icon.png",
     "snippet": "Watch trailers from www.comingsoon.it",
-    "prevyeardl": 434479
+    "prevyeardl": 435181
   },
   {
     "id": "plugin.video.composite_for_plex",
@@ -25940,10 +25940,10 @@
     "disclaimer": "Composite KHÔNG phải là một tiện ích chính thức của Plex và không được Plex hỗ trợ hoặc xác nhận.",
     "size": "852KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 968497,
+    "downloads": 969631,
     "icon": "/images/addons/omega/plugin.video.composite_for_plex/resources/media/icon.png",
     "snippet": "Browse and play video, music and photo media files managed by Plex Media Server.\n\nFork of...",
-    "prevyeardl": 967363
+    "prevyeardl": 968497
   },
   {
     "id": "plugin.video.contv",
@@ -26002,10 +26002,10 @@
     ],
     "size": "162KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 728747,
+    "downloads": 729832,
     "icon": "/images/addons/omega/plugin.video.contv/resources/icon.png",
     "snippet": "ConTV",
-    "prevyeardl": 727662
+    "prevyeardl": 728747
   },
   {
     "id": "plugin.video.cook",
@@ -26064,10 +26064,10 @@
     ],
     "size": "38KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 683399,
+    "downloads": 684369,
     "icon": "/images/addons/omega/plugin.video.cook/resources/icon.png",
     "snippet": "Cooking Channel",
-    "prevyeardl": 682429
+    "prevyeardl": 683399
   },
   {
     "id": "plugin.video.courttv",
@@ -26126,10 +26126,10 @@
     ],
     "size": "366KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 839400,
+    "downloads": 840681,
     "icon": "/images/addons/omega/plugin.video.courttv/resources/icon.png",
     "snippet": "Court TV Live",
-    "prevyeardl": 838119
+    "prevyeardl": 839400
   },
   {
     "id": "plugin.video.crackle",
@@ -26257,10 +26257,10 @@
     ],
     "size": "1515KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 192282,
+    "downloads": 192487,
     "icon": "/images/addons/omega/plugin.video.ctuplinkrss/icon.png",
     "snippet": "c't uplink: News from Nerdistan",
-    "prevyeardl": 192077
+    "prevyeardl": 192282
   },
   {
     "id": "plugin.video.curiositystream",
@@ -26322,10 +26322,10 @@
     ],
     "size": "440KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 447340,
+    "downloads": 447829,
     "icon": "/images/addons/omega/plugin.video.curiositystream/resources/icon.png",
     "snippet": "Curiositystream Kodi Plugin",
-    "prevyeardl": 446851
+    "prevyeardl": 447340
   },
   {
     "id": "plugin.video.dabl",
@@ -26384,10 +26384,10 @@
     ],
     "size": "212KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 310225,
+    "downloads": 310682,
     "icon": "/images/addons/omega/plugin.video.dabl/resources/icon.png",
     "snippet": "DABL Network Live",
-    "prevyeardl": 309768
+    "prevyeardl": 310225
   },
   {
     "id": "plugin.video.dailymotion_com",
@@ -26541,10 +26541,10 @@
     ],
     "size": "1477KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1421858,
+    "downloads": 1423374,
     "icon": "/images/addons/omega/plugin.video.documentaryheaven/resources/icon.png",
     "snippet": "Documentary Heaven is a website offering collection of documentaries spanning across many genres.",
-    "prevyeardl": 1420342
+    "prevyeardl": 1421858
   },
   {
     "id": "plugin.video.dr.dk.bonanza",
@@ -26603,10 +26603,10 @@
     "news": "Version 3.2.1 - 2020-03-06\n- Updated addon to match website changes\n- Moving \"ownership\" of the addon, hence Tommy have stopped developing on the addon.\n- re-factor for Leia and Matrix\n    ",
     "size": "157KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 288565,
+    "downloads": 289005,
     "icon": "/images/addons/omega/plugin.video.dr.dk.bonanza/resources/icon.png",
     "snippet": "Best and worst from DR's archives",
-    "prevyeardl": 288125
+    "prevyeardl": 288565
   },
   {
     "id": "plugin.video.drnu",
@@ -26810,9 +26810,9 @@
     ],
     "size": "28KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 290726,
+    "downloads": 291200,
     "icon": "/images/addons/omega/plugin.video.eitb/icon.png",
-    "prevyeardl": 290252
+    "prevyeardl": 290726
   },
   {
     "id": "plugin.video.esa",
@@ -26930,10 +26930,10 @@
     ],
     "size": "284KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 604180,
+    "downloads": 605044,
     "icon": "/images/addons/omega/plugin.video.eso/icon.png",
     "snippet": "Watch the ESO videos from the ESO web site.",
-    "prevyeardl": 603316
+    "prevyeardl": 604180
   },
   {
     "id": "plugin.video.eventvods",
@@ -26985,10 +26985,10 @@
     ],
     "size": "1720KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 325747,
+    "downloads": 326264,
     "icon": "/images/addons/omega/plugin.video.eventvods/resources/icon.png",
     "snippet": "This is an unofficial addon that gives you access to the latests esports events from...",
-    "prevyeardl": 325230
+    "prevyeardl": 325747
   },
   {
     "id": "plugin.video.external.library",
@@ -27107,10 +27107,10 @@
     ],
     "size": "50KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 556205,
+    "downloads": 556995,
     "icon": "/images/addons/omega/plugin.video.filmarkivet/resources/icon.png",
     "snippet": "Watch movies from the Swedish Film Institute film archive",
-    "prevyeardl": 555415
+    "prevyeardl": 556205
   },
   {
     "id": "plugin.video.filmfriend",
@@ -27168,10 +27168,10 @@
     ],
     "size": "194KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 628460,
+    "downloads": 629250,
     "icon": "/images/addons/omega/plugin.video.filmfriend/resources/icon.png",
     "snippet": "This video add-on provides access to shows and movies of Filmfriend.de.",
-    "prevyeardl": 627670
+    "prevyeardl": 628460
   },
   {
     "id": "plugin.video.filmsforaction",
@@ -27229,10 +27229,10 @@
     ],
     "size": "164KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1069582,
+    "downloads": 1070935,
     "icon": "/images/addons/omega/plugin.video.filmsforaction/icon.png",
     "snippet": "Films For Action videos",
-    "prevyeardl": 1068229
+    "prevyeardl": 1069582
   },
   {
     "id": "plugin.video.focussat",
@@ -27289,10 +27289,10 @@
     "reuselanguageinvoker": "true",
     "size": "309KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 286286,
+    "downloads": 286581,
     "icon": "/images/addons/omega/plugin.video.focussat/resources/icon.png",
     "snippet": "Watch Live TV and on-demand TV with your Focus Sat subscription.",
-    "prevyeardl": 285991
+    "prevyeardl": 286286
   },
   {
     "id": "plugin.video.foodnetwork.canada",
@@ -27351,10 +27351,10 @@
     ],
     "size": "206KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 332317,
+    "downloads": 332784,
     "icon": "/images/addons/omega/plugin.video.foodnetwork.canada/resources/icon.png",
     "snippet": "Food Network Canada Video Addon",
-    "prevyeardl": 331850
+    "prevyeardl": 332317
   },
   {
     "id": "plugin.video.formula1",
@@ -27475,10 +27475,10 @@
     ],
     "size": "337KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 374102,
+    "downloads": 374715,
     "icon": "/images/addons/omega/plugin.video.fosdem/resources/icon.png",
     "snippet": "Videos of FOSDEM talks",
-    "prevyeardl": 373489
+    "prevyeardl": 374102
   },
   {
     "id": "plugin.video.fox.news",
@@ -27537,10 +27537,10 @@
     ],
     "size": "133KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1230468,
+    "downloads": 1232191,
     "icon": "/images/addons/omega/plugin.video.fox.news/resources/icon.png",
     "snippet": "Fox News Videos",
-    "prevyeardl": 1228745
+    "prevyeardl": 1230468
   },
   {
     "id": "plugin.video.francetv",
@@ -27661,10 +27661,10 @@
     ],
     "size": "201KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 918025,
+    "downloads": 919510,
     "icon": "/images/addons/omega/plugin.video.freeform/resources/icon.png",
     "snippet": "Freeform",
-    "prevyeardl": 916540
+    "prevyeardl": 918025
   },
   {
     "id": "plugin.video.funcarrun",
@@ -27737,10 +27737,10 @@
     ],
     "size": "2160KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 193083,
+    "downloads": 193356,
     "icon": "/images/addons/omega/plugin.video.funcarrun/resources/icon.png",
     "snippet": "Watch videos of the Dutch Funcarrun Rally",
-    "prevyeardl": 192810
+    "prevyeardl": 193083
   },
   {
     "id": "plugin.video.funhausarchive",
@@ -27859,10 +27859,10 @@
     ],
     "size": "760KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 190736,
+    "downloads": 191021,
     "icon": "/images/addons/omega/plugin.video.gamegurumania/resources/icon.png",
     "snippet": "Watch game videos made from ggmania.com",
-    "prevyeardl": 190451
+    "prevyeardl": 190736
   },
   {
     "id": "plugin.video.gamekings",
@@ -27982,10 +27982,10 @@
     ],
     "size": "357KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 571117,
+    "downloads": 571839,
     "icon": "/images/addons/omega/plugin.video.gq/resources/icon.png",
     "snippet": "GQ Magazine HD Video Addon",
-    "prevyeardl": 570395
+    "prevyeardl": 571117
   },
   {
     "id": "plugin.video.greekvoice",
@@ -28043,10 +28043,10 @@
     ],
     "size": "706KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 247602,
+    "downloads": 247961,
     "icon": "/images/addons/omega/plugin.video.greekvoice/resources/art/icon.png",
     "snippet": "Greek Voice addon",
-    "prevyeardl": 247243
+    "prevyeardl": 247602
   },
   {
     "id": "plugin.video.hbogoeu",
@@ -28120,10 +28120,10 @@
     ],
     "size": "1921KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 29059,
+    "downloads": 29116,
     "icon": "/images/addons/omega/plugin.video.hbogoeu/resources/icon.png",
     "snippet": "Watch HBO® GO EU+Nordic content in Kodi. Valid HBO® account required.",
-    "prevyeardl": 29002
+    "prevyeardl": 29059
   },
   {
     "id": "plugin.video.hdaustria",
@@ -28194,10 +28194,10 @@
     "reuselanguageinvoker": "true",
     "size": "703KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 337116,
+    "downloads": 337447,
     "icon": "/images/addons/omega/plugin.video.hdaustria/resources/icon.png",
     "snippet": "Watch Live TV and on-demand TV with your HD Austria subscription.",
-    "prevyeardl": 336785
+    "prevyeardl": 337116
   },
   {
     "id": "plugin.video.hdhomerun.simple",
@@ -28283,10 +28283,10 @@
     "disclaimer": "Richiede un dispositivo HDHomeRun compatibile",
     "size": "672KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 365814,
+    "downloads": 366282,
     "icon": "/images/addons/omega/plugin.video.hdhomerun.simple/resources/images/icon.png",
     "snippet": "Simple HDHomeRun Interface.",
-    "prevyeardl": 365346
+    "prevyeardl": 365814
   },
   {
     "id": "plugin.video.imdb.trailers",
@@ -28563,10 +28563,10 @@
     ],
     "size": "26KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 278223,
+    "downloads": 278647,
     "icon": "/images/addons/omega/plugin.video.iranintl/icon.png",
     "snippet": "Iran International TV",
-    "prevyeardl": 277799
+    "prevyeardl": 278223
   },
   {
     "id": "plugin.video.ispot.tv",
@@ -28685,11 +28685,11 @@
     "source": "https://github.com/jpcandioti/plugin.video.jpcandioti.5rtv",
     "size": "77KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 635326,
+    "downloads": 636134,
     "icon": "/images/addons/omega/plugin.video.jpcandioti.5rtv/icon.png",
     "description": "5RTV is the Public Channel of the Province of Santa Fe, Argentina.",
     "snippet": "5RTV is the Public Channel of the Province of Santa Fe, Argentina.",
-    "prevyeardl": 634518
+    "prevyeardl": 635326
   },
   {
     "id": "plugin.video.lacapitv",
@@ -28761,10 +28761,10 @@
     "news": "Start the project",
     "size": "1347KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 240982,
+    "downloads": 241318,
     "icon": "/images/addons/omega/plugin.video.lacapitv/resources/icon.png",
     "snippet": "Interspace television",
-    "prevyeardl": 240646
+    "prevyeardl": 240982
   },
   {
     "id": "plugin.video.lbry",
@@ -28818,10 +28818,10 @@
     ],
     "size": "133KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 383074,
+    "downloads": 383683,
     "icon": "/images/addons/omega/plugin.video.lbry/resources/assets/256x256.png",
     "snippet": "Plugin for LBRY",
-    "prevyeardl": 382465
+    "prevyeardl": 383074
   },
   {
     "id": "plugin.video.lighttv",
@@ -28880,10 +28880,10 @@
     ],
     "size": "60KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 551724,
+    "downloads": 552544,
     "icon": "/images/addons/omega/plugin.video.lighttv/resources/icon.png",
     "snippet": "LIGHTtv Live",
-    "prevyeardl": 550904
+    "prevyeardl": 551724
   },
   {
     "id": "plugin.video.liveleak",
@@ -28941,10 +28941,10 @@
     ],
     "size": "373KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 30885,
+    "downloads": 30940,
     "icon": "/images/addons/omega/plugin.video.liveleak/resources/icon.png",
     "snippet": "Watch LiveLeak.com Videos",
-    "prevyeardl": 30830
+    "prevyeardl": 30885
   },
   {
     "id": "plugin.video.livestream",
@@ -29002,10 +29002,10 @@
     ],
     "size": "91KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2074221,
+    "downloads": 2077499,
     "icon": "/images/addons/omega/plugin.video.livestream/icon.png",
     "snippet": "Livestream.com Videos",
-    "prevyeardl": 2070943
+    "prevyeardl": 2074221
   },
   {
     "id": "plugin.video.longnow",
@@ -29063,10 +29063,10 @@
     "news": "v0.1.2 (2020-12-28)\n- update for matrix compatibility",
     "size": "178KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 215266,
+    "downloads": 215618,
     "icon": "/images/addons/omega/plugin.video.longnow/resources/icon.png",
     "snippet": "Long Now Seminar Viewer",
-    "prevyeardl": 214914
+    "prevyeardl": 215266
   },
   {
     "id": "plugin.video.manoto",
@@ -29123,10 +29123,10 @@
     ],
     "size": "191KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 367755,
+    "downloads": 368326,
     "icon": "/images/addons/omega/plugin.video.manoto/resources/icon.png",
     "snippet": "Manoto TV",
-    "prevyeardl": 367184
+    "prevyeardl": 367755
   },
   {
     "id": "plugin.video.mazacka",
@@ -29195,10 +29195,10 @@
     "news": "v2.0.1 (2021-07-04)\n  - 1080p stream currently unavailable\n  ",
     "size": "1203KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 212787,
+    "downloads": 213115,
     "icon": "/images/addons/omega/plugin.video.mazacka/icon.png",
     "snippet": "Take a live tour through the streets of Prague, Czech Republic.",
-    "prevyeardl": 212459
+    "prevyeardl": 212787
   },
   {
     "id": "plugin.video.mdrplus",
@@ -29256,10 +29256,10 @@
     ],
     "size": "191KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 301403,
+    "downloads": 301856,
     "icon": "/images/addons/omega/plugin.video.mdrplus/resources/icon.png",
     "snippet": "This is an add-on for http://www.mdr.de/.",
-    "prevyeardl": 300950
+    "prevyeardl": 301403
   },
   {
     "id": "plugin.video.media-ccc-de",
@@ -29317,10 +29317,10 @@
     ],
     "size": "253KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 334611,
+    "downloads": 335136,
     "icon": "/images/addons/omega/plugin.video.media-ccc-de/icon.png",
     "snippet": "Videos of Chaos Computer Club events.",
-    "prevyeardl": 334086
+    "prevyeardl": 334611
   },
   {
     "id": "plugin.video.metv",
@@ -29379,10 +29379,10 @@
     ],
     "size": "147KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1056183,
+    "downloads": 1057704,
     "icon": "/images/addons/omega/plugin.video.metv/resources/icon.png",
     "snippet": "MeTV",
-    "prevyeardl": 1054662
+    "prevyeardl": 1056183
   },
   {
     "id": "plugin.video.milbtv",
@@ -29581,10 +29581,10 @@
     ],
     "size": "372KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1240199,
+    "downloads": 1242330,
     "icon": "/images/addons/omega/plugin.video.mms/resources/media/icon.png",
     "snippet": "Find missing videos",
-    "prevyeardl": 1238068
+    "prevyeardl": 1240199
   },
   {
     "id": "plugin.video.montreal.greek-tv",
@@ -29770,10 +29770,10 @@
     "description": "This video plugin provides access to more than 1800 videos, 8 vodcasts and 4 nasa-tv livestreams\nAll content is dynamic and should be always up to date.",
     "size": "1508KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1200121,
+    "downloads": 1201812,
     "icon": "/images/addons/omega/plugin.video.nasa/icon.png",
     "snippet": "Video plugin to access content from nasa.gov",
-    "prevyeardl": 1198430
+    "prevyeardl": 1200121
   },
   {
     "id": "plugin.video.nbcsnliveextra",
@@ -29829,10 +29829,10 @@
     ],
     "size": "365KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1747100,
+    "downloads": 1750228,
     "icon": "/images/addons/omega/plugin.video.nbcsnliveextra/icon.png",
     "snippet": "Watch NBCSN Live Extra",
-    "prevyeardl": 1743972
+    "prevyeardl": 1747100
   },
   {
     "id": "plugin.video.newyankeeworkshop",
@@ -29889,10 +29889,10 @@
     ],
     "size": "285KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 273234,
+    "downloads": 273688,
     "icon": "/images/addons/omega/plugin.video.newyankeeworkshop/icon.png",
     "snippet": "Episodes of The New Yankee Workshop",
-    "prevyeardl": 272780
+    "prevyeardl": 273234
   },
   {
     "id": "plugin.video.nhklive",
@@ -30137,10 +30137,10 @@
     ],
     "size": "829KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 381394,
+    "downloads": 381929,
     "icon": "/images/addons/omega/plugin.video.npr/resources/icon.png",
     "snippet": "NPR Music Video Addon",
-    "prevyeardl": 380859
+    "prevyeardl": 381394
   },
   {
     "id": "plugin.video.nrk",
@@ -30253,10 +30253,10 @@
     ],
     "size": "195KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 173128,
+    "downloads": 173442,
     "icon": "/images/addons/omega/plugin.video.nwl/icon.png",
     "snippet": "Watch Northwoods League baseball\n        ",
-    "prevyeardl": 172814
+    "prevyeardl": 173128
   },
   {
     "id": "plugin.video.opentakserver",
@@ -30510,10 +30510,10 @@
     ],
     "size": "504KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 496049,
+    "downloads": 496765,
     "icon": "/images/addons/omega/plugin.video.pbskids/resources/icon.png",
     "snippet": "PBS Kids",
-    "prevyeardl": 495333
+    "prevyeardl": 496049
   },
   {
     "id": "plugin.video.pcloud-video-streaming",
@@ -30646,10 +30646,10 @@
     ],
     "size": "156KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 406548,
+    "downloads": 407218,
     "icon": "/images/addons/omega/plugin.video.phoenixmediathek/resources/icon.png",
     "snippet": "This video add-on provides access to videos of the German broadcaster Phoenix.",
-    "prevyeardl": 405878
+    "prevyeardl": 406548
   },
   {
     "id": "plugin.video.picta",
@@ -30717,10 +30717,10 @@
     "news": "2.1.0 (2021-07-20)\nAdd new Search item\n        ",
     "size": "771KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 248238,
+    "downloads": 248611,
     "icon": "/images/addons/omega/plugin.video.picta/resources/icon.png",
     "snippet": "Picta Plataforma de Contenidos Audiovisuales de Cuba",
-    "prevyeardl": 247865
+    "prevyeardl": 248238
   },
   {
     "id": "plugin.video.piped",
@@ -30860,10 +30860,10 @@
     "disclaimer": "Требуется серверное ПО Playon",
     "size": "2261KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 673658,
+    "downloads": 674435,
     "icon": "/images/addons/omega/plugin.video.playonbrowser/resources/images/icon.png",
     "snippet": "Browse PlayOn from Kodi.",
-    "prevyeardl": 672881
+    "prevyeardl": 673658
   },
   {
     "id": "plugin.video.popcornflix",
@@ -30922,10 +30922,10 @@
     ],
     "size": "264KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 3885460,
+    "downloads": 3891116,
     "icon": "/images/addons/omega/plugin.video.popcornflix/resources/icon.png",
     "snippet": "Popcornflix.com Video Addon",
-    "prevyeardl": 3879804
+    "prevyeardl": 3885460
   },
   {
     "id": "plugin.video.popcorntimes",
@@ -30981,10 +30981,10 @@
     ],
     "size": "332KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1758949,
+    "downloads": 1761687,
     "icon": "/images/addons/omega/plugin.video.popcorntimes/resources/img/icon.png",
     "snippet": "Video plugin for popcorntimes.tv",
-    "prevyeardl": 1756211
+    "prevyeardl": 1758949
   },
   {
     "id": "plugin.video.powerunlimited",
@@ -31396,10 +31396,10 @@
     "reuselanguageinvoker": "true",
     "size": "1368KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2043656,
+    "downloads": 2046213,
     "icon": "/images/addons/omega/plugin.video.redbull.tv/resources/media/icon.png",
     "snippet": "Watch Red Bull TV, live and on demand.",
-    "prevyeardl": 2041099
+    "prevyeardl": 2043656
   },
   {
     "id": "plugin.video.regiotv",
@@ -31459,10 +31459,10 @@
     "reuselanguageinvoker": "true",
     "size": "51KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 518371,
+    "downloads": 519154,
     "icon": "/images/addons/omega/plugin.video.regiotv/resources/media/icon.png",
     "snippet": "Flemish regional television",
-    "prevyeardl": 517588
+    "prevyeardl": 518371
   },
   {
     "id": "plugin.video.repubblicaitaliana",
@@ -31822,10 +31822,10 @@
     "news": "- Fixed error with Livestream not existing\n- Reordered channels\n- Fix game string",
     "size": "1329KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 279862,
+    "downloads": 280283,
     "icon": "/images/addons/omega/plugin.video.rocketbeans/icon.png",
     "snippet": "Rocket Beans TV | 24/7 Entertainment",
-    "prevyeardl": 279441
+    "prevyeardl": 279862
   },
   {
     "id": "plugin.video.rsiplaytv",
@@ -31969,10 +31969,10 @@
     ],
     "size": "137KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 424804,
+    "downloads": 425441,
     "icon": "/images/addons/omega/plugin.video.rtpplay/icon.png",
     "snippet": "Play live and on-demand broadcasts from RTP Play",
-    "prevyeardl": 424167
+    "prevyeardl": 424804
   },
   {
     "id": "plugin.video.rtsplaytv",
@@ -32376,10 +32376,10 @@
     ],
     "size": "113KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 484202,
+    "downloads": 484906,
     "icon": "/images/addons/omega/plugin.video.shoutfactorytv/resources/icon.png",
     "snippet": "Shout Factory TV Video Addon",
-    "prevyeardl": 483498
+    "prevyeardl": 484202
   },
   {
     "id": "plugin.video.simplego",
@@ -32515,10 +32515,10 @@
     ],
     "size": "633KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1082853,
+    "downloads": 1083734,
     "icon": "/images/addons/omega/plugin.video.skyvideoitalia/resources/icon.png",
     "snippet": "Show content from Sky Video Italia",
-    "prevyeardl": 1081972
+    "prevyeardl": 1082853
   },
   {
     "id": "plugin.video.sms",
@@ -32600,10 +32600,10 @@
     ],
     "size": "1203KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 392125,
+    "downloads": 392780,
     "icon": "/images/addons/omega/plugin.video.sms/resources/icon.png",
     "snippet": "The official Kodi addon for Scoot Media Streamer.",
-    "prevyeardl": 391470
+    "prevyeardl": 392125
   },
   {
     "id": "plugin.video.southpark_unofficial",
@@ -32661,9 +32661,9 @@
     ],
     "size": "5371KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1218466,
+    "downloads": 1220198,
     "icon": "/images/addons/omega/plugin.video.southpark_unofficial/icon.png",
-    "prevyeardl": 1216734
+    "prevyeardl": 1218466
   },
   {
     "id": "plugin.video.sportschau",
@@ -32721,10 +32721,10 @@
     ],
     "size": "20KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 587571,
+    "downloads": 588451,
     "icon": "/images/addons/omega/plugin.video.sportschau/resources/icon.png",
     "snippet": "Videos und livestreams of the German Sportschau.",
-    "prevyeardl": 586691
+    "prevyeardl": 587571
   },
   {
     "id": "plugin.video.spursplay",
@@ -32845,10 +32845,10 @@
     "website": "https://www.srf.ch/play",
     "size": "29KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 21012,
+    "downloads": 21054,
     "icon": "/images/addons/omega/plugin.video.srf_ch_replay/resources/icon.png",
     "snippet": "[DEPRECATED &amp; BROKEN] The unofficial SRF Replay add-on plays TV shows from the SRF channel.",
-    "prevyeardl": 20970
+    "prevyeardl": 21012
   },
   {
     "id": "plugin.video.srfplaytv",
@@ -33025,10 +33025,10 @@
     "forum": "https://github.com/ManBehindMooN/kodi_plugin_video_srgssr_ch_replay/discussions",
     "size": "1035KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 227188,
+    "downloads": 227579,
     "icon": "/images/addons/omega/plugin.video.srgssr_ch_replay/resources/icon.png",
     "snippet": "The unofficial SRG SSR Replay add-on lists and plays TV shows from the channels SRF,...",
-    "prevyeardl": 226797
+    "prevyeardl": 227188
   },
   {
     "id": "plugin.video.stalkervod",
@@ -33239,10 +33239,10 @@
     ],
     "size": "183KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 360510,
+    "downloads": 360903,
     "icon": "/images/addons/omega/plugin.video.svtplay/icon.png",
     "snippet": "Watch content from SVT Play.",
-    "prevyeardl": 360117
+    "prevyeardl": 360510
   },
   {
     "id": "plugin.video.swiplaytv",
@@ -33460,10 +33460,10 @@
     ],
     "size": "84KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 339749,
+    "downloads": 340241,
     "icon": "/images/addons/omega/plugin.video.tbdtv/resources/icon.png",
     "snippet": "TBD TV Live",
-    "prevyeardl": 339257
+    "prevyeardl": 339749
   },
   {
     "id": "plugin.video.ted.talks",
@@ -33520,10 +33520,10 @@
     ],
     "size": "56KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 643485,
+    "downloads": 644353,
     "icon": "/images/addons/omega/plugin.video.ted.talks/resources/icon.png",
     "snippet": "Watch talks from TED.com, a site dedicated to 'Ideas Worth Spreading'",
-    "prevyeardl": 642617
+    "prevyeardl": 643485
   },
   {
     "id": "plugin.video.teliaplay-se",
@@ -33597,10 +33597,10 @@
     ],
     "size": "765KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 254862,
+    "downloads": 255274,
     "icon": "/images/addons/omega/plugin.video.teliaplay-se/resources/icon.png",
     "snippet": "Watch content provided by Telia Play SE.",
-    "prevyeardl": 254450
+    "prevyeardl": 254862
   },
   {
     "id": "plugin.video.themoviedb.helper",
@@ -33754,10 +33754,10 @@
     "disclaimer": "Tubed對從Google API收到的訊息的使用將遵守Google API服務用戶數據政策，包括“限制使用”要求。有關如何處理數據的更多信息，請參見Tubed的隱私政策，網址為https://panicked.xyz/tubed-privacy/",
     "size": "866KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1070491,
+    "downloads": 1072063,
     "icon": "/images/addons/omega/plugin.video.tubed/resources/media/icon.png",
     "snippet": "Watch your favorite YouTube content on Kodi",
-    "prevyeardl": 1068919
+    "prevyeardl": 1070491
   },
   {
     "id": "plugin.video.tv3.cat",
@@ -33875,10 +33875,10 @@
     ],
     "size": "405KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 291623,
+    "downloads": 292002,
     "icon": "/images/addons/omega/plugin.video.tvo/resources/icon.png",
     "snippet": "TV Ontario Videos",
-    "prevyeardl": 291244
+    "prevyeardl": 291623
   },
   {
     "id": "plugin.video.tvokids",
@@ -33937,10 +33937,10 @@
     ],
     "size": "97KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 225132,
+    "downloads": 225440,
     "icon": "/images/addons/omega/plugin.video.tvokids/resources/icon.png",
     "snippet": "TV Ontario Kids Videos",
-    "prevyeardl": 224824
+    "prevyeardl": 225132
   },
   {
     "id": "plugin.video.tvsplayer",
@@ -34075,10 +34075,10 @@
     "reuselanguageinvoker": "true",
     "size": "520KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 223223,
+    "downloads": 223507,
     "icon": "/images/addons/omega/plugin.video.tvvlaanderen/resources/icon.png",
     "snippet": "Watch Live TV and on-demand TV with your TV Vlaanderen subscription.",
-    "prevyeardl": 222939
+    "prevyeardl": 223223
   },
   {
     "id": "plugin.video.tweakers",
@@ -34137,10 +34137,10 @@
     ],
     "size": "196KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 337241,
+    "downloads": 337789,
     "icon": "/images/addons/omega/plugin.video.tweakers/resources/icon.png",
     "snippet": "Watch tech videos from Tweakers.net (dutch)",
-    "prevyeardl": 336693
+    "prevyeardl": 337241
   },
   {
     "id": "plugin.video.twitch",
@@ -34207,10 +34207,10 @@
     "description": "Watch your favorite gaming streams!",
     "size": "582KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1330009,
+    "downloads": 1331546,
     "icon": "/images/addons/omega/plugin.video.twitch/resources/media/icon.png",
     "snippet": "Twitch video plugin",
-    "prevyeardl": 1328472
+    "prevyeardl": 1330009
   },
   {
     "id": "plugin.video.videomediaset",
@@ -34273,10 +34273,10 @@
     ],
     "size": "79KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1503280,
+    "downloads": 1504739,
     "icon": "/images/addons/omega/plugin.video.videomediaset/resources/icon.png",
     "snippet": "The broadcasts of Mediaset channels",
-    "prevyeardl": 1501821
+    "prevyeardl": 1503280
   },
   {
     "id": "plugin.video.viervijfzes",
@@ -34352,10 +34352,10 @@
     "reuselanguageinvoker": "true",
     "size": "693KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 591049,
+    "downloads": 591802,
     "icon": "/images/addons/omega/plugin.video.viervijfzes/resources/icon.png",
     "snippet": "Watch content from Play4, Play5 and Play6.",
-    "prevyeardl": 590296
+    "prevyeardl": 591049
   },
   {
     "id": "plugin.video.vimcasts",
@@ -34416,10 +34416,10 @@
     ],
     "size": "186KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 210260,
+    "downloads": 210616,
     "icon": "/images/addons/omega/plugin.video.vimcasts/icon.png",
     "snippet": "Watch screencasts about Vim, the text editor, from http://vimcasts.org",
-    "prevyeardl": 209904
+    "prevyeardl": 210260
   },
   {
     "id": "plugin.video.vimeo",
@@ -34774,10 +34774,10 @@
     ],
     "size": "96KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 591592,
+    "downloads": 592556,
     "icon": "/images/addons/omega/plugin.video.wabc/resources/icon.png",
     "snippet": "WABC Programs",
-    "prevyeardl": 590628
+    "prevyeardl": 591592
   },
   {
     "id": "plugin.video.wdrmaus",
@@ -34835,10 +34835,10 @@
     ],
     "size": "213KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 239803,
+    "downloads": 240176,
     "icon": "/images/addons/omega/plugin.video.wdrmaus/resources/icon.png",
     "snippet": "View videos from the German tv broadcaster \"WDR\" catered towards children.",
-    "prevyeardl": 239430
+    "prevyeardl": 239803
   },
   {
     "id": "plugin.video.weltspiegel",
@@ -34910,10 +34910,10 @@
     "news": "version 1.0.0\n * Initial release\n    ",
     "size": "2223KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 238975,
+    "downloads": 239335,
     "icon": "/images/addons/omega/plugin.video.weltspiegel/resources/assets/icon.png",
     "snippet": "Direct access to the Weltspiegel videos of Germany's public broadcaster ARD.",
-    "prevyeardl": 238615
+    "prevyeardl": 238975
   },
   {
     "id": "plugin.video.wnbc",
@@ -34972,10 +34972,10 @@
     ],
     "size": "109KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 631242,
+    "downloads": 632233,
     "icon": "/images/addons/omega/plugin.video.wnbc/resources/icon.png",
     "snippet": "WNBC Programs",
-    "prevyeardl": 630251
+    "prevyeardl": 631242
   },
   {
     "id": "plugin.video.worldstarhiphop",
@@ -35096,10 +35096,10 @@
     ],
     "size": "166KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 281968,
+    "downloads": 282409,
     "icon": "/images/addons/omega/plugin.video.wrallocal/resources/icon.png",
     "snippet": "WRAL Local Weather and News",
-    "prevyeardl": 281527
+    "prevyeardl": 281968
   },
   {
     "id": "plugin.video.wsj",
@@ -35158,10 +35158,10 @@
     ],
     "size": "315KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 284249,
+    "downloads": 284617,
     "icon": "/images/addons/omega/plugin.video.wsj/resources/icon.png",
     "snippet": "The Wall Street Journal Live",
-    "prevyeardl": 283881
+    "prevyeardl": 284249
   },
   {
     "id": "plugin.video.yelo",
@@ -35224,10 +35224,10 @@
     "news": "v1.0.2 (2021-03-04)\n- Fix an exception on Matrix when using IPTV Manager (@dagwieers)\n\nv1.0.1 (2020-11-02)\n- Add Kodi 19 checks @shycoderX)\n- Load EPG in the background (@shycoderX)\n- Add device registration for Play subscription (@fripsy)\n- Use sock.sendall instead of sock.send (@michaelarnauts)\n\n### v1.0.0 (2020-05-22)\n- Add Dutch translations (@dagwieers)\n- Add support for IPTV Manager (@shycoderX, @dagwieers)\n        ",
     "size": "51KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 429190,
+    "downloads": 429908,
     "icon": "/images/addons/omega/plugin.video.yelo/resources/icon.png",
     "snippet": "Stream live streams from Yelo Play",
-    "prevyeardl": 428472
+    "prevyeardl": 429190
   },
   {
     "id": "plugin.video.youtube",
@@ -35433,10 +35433,10 @@
     ],
     "size": "130KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 905112,
+    "downloads": 906251,
     "icon": "/images/addons/omega/plugin.video.zdf_de_lite/resources/icon.png",
     "snippet": "Watch videos on demand from the ZDF Mediathek.",
-    "prevyeardl": 903973
+    "prevyeardl": 905112
   },
   {
     "id": "plugin.video.zdftivi",
@@ -35494,10 +35494,10 @@
     ],
     "size": "33KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 371015,
+    "downloads": 371585,
     "icon": "/images/addons/omega/plugin.video.zdftivi/resources/icon.png",
     "snippet": "Videos on demand for children from the ZDF Mediathek.",
-    "prevyeardl": 370445
+    "prevyeardl": 371015
   },
   {
     "id": "plugin.video.zoneminder",
@@ -35551,10 +35551,10 @@
     ],
     "size": "221KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 461334,
+    "downloads": 462057,
     "icon": "/images/addons/omega/plugin.video.zoneminder/resources/icon.png",
     "snippet": "View ZoneMinder video surveillance system",
-    "prevyeardl": 460611
+    "prevyeardl": 461334
   },
   {
     "id": "plugin.whereareyou",
@@ -36049,10 +36049,10 @@
     "news": "",
     "size": "1150KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4176836,
+    "downloads": 4182547,
     "icon": "/images/addons/omega/pvr.freebox/icon.png",
     "snippet": "Freebox TV PVR. https://github.com/aassif/pvr.freebox",
-    "prevyeardl": 4171125
+    "prevyeardl": 4176836
   },
   {
     "id": "pvr.hdhomerun",
@@ -37642,7 +37642,7 @@
     "nochangelog": "true",
     "size": "785KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 217199,
+    "downloads": 217603,
     "icons": [
       {
         "remotepath": "",
@@ -37650,7 +37650,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 216795
+    "prevyeardl": 217199
   },
   {
     "id": "resource.images.backgroundoverlays.basic",
@@ -37689,7 +37689,7 @@
     "nochangelog": "true",
     "size": "4749KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 655155,
+    "downloads": 656278,
     "icons": [
       {
         "remotepath": "",
@@ -37697,7 +37697,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 654032
+    "prevyeardl": 655155
   },
   {
     "id": "resource.images.busyspinners.basic",
@@ -37732,7 +37732,7 @@
     "nochangelog": "true",
     "size": "7415KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 403369,
+    "downloads": 404064,
     "icons": [
       {
         "remotepath": "",
@@ -37740,7 +37740,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 402674
+    "prevyeardl": 403369
   },
   {
     "id": "resource.images.catchuptvandmore",
@@ -37903,9 +37903,9 @@
     ],
     "size": "11707KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 188069,
+    "downloads": 188396,
     "icon": "/images/addons/omega/resource.images.gamestudios.grayscale/icon.png",
-    "prevyeardl": 187742
+    "prevyeardl": 188069
   },
   {
     "id": "resource.images.iplayerwww",
@@ -37962,10 +37962,10 @@
     "news": "v1.0.0\nInitial release.\n   ",
     "size": "629KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2063529,
+    "downloads": 2066112,
     "icon": "/images/addons/omega/resource.images.iplayerwww/resources/icon.png",
     "snippet": "Logos and artwork for the iPlayer WWW add-on",
-    "prevyeardl": 2060946
+    "prevyeardl": 2063529
   },
   {
     "id": "resource.images.languageflags-flat",
@@ -38001,7 +38001,7 @@
     "nofanart": "true",
     "size": "116KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 115654,
+    "downloads": 115860,
     "icons": [
       {
         "remotepath": "",
@@ -38009,7 +38009,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 115448
+    "prevyeardl": 115654
   },
   {
     "id": "resource.images.languageflags.colour",
@@ -38045,7 +38045,7 @@
     "nofanart": "true",
     "size": "1166KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 3015329,
+    "downloads": 3020196,
     "icons": [
       {
         "remotepath": "",
@@ -38053,7 +38053,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 3010462
+    "prevyeardl": 3015329
   },
   {
     "id": "resource.images.languageflags.completepack",
@@ -38098,10 +38098,10 @@
     ],
     "size": "157KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 257999,
+    "downloads": 258481,
     "icon": "/images/addons/omega/resource.images.languageflags.completepack/icon.png",
     "snippet": "Language Flags Complete Pack",
-    "prevyeardl": 257517
+    "prevyeardl": 257999
   },
   {
     "id": "resource.images.languageflags.rounded",
@@ -38147,9 +38147,9 @@
     ],
     "size": "2130KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1013116,
+    "downloads": 1014880,
     "icon": "/images/addons/omega/resource.images.languageflags.rounded/icon.png",
-    "prevyeardl": 1011352
+    "prevyeardl": 1013116
   },
   {
     "id": "resource.images.moviecountryicons.flags",
@@ -38203,9 +38203,9 @@
     ],
     "size": "5498KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 231440,
+    "downloads": 231864,
     "icon": "/images/addons/omega/resource.images.moviecountryicons.flags/icon.png",
-    "prevyeardl": 231016
+    "prevyeardl": 231440
   },
   {
     "id": "resource.images.moviecountryicons.maps",
@@ -38259,9 +38259,9 @@
     ],
     "size": "2153KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 538459,
+    "downloads": 539448,
     "icon": "/images/addons/omega/resource.images.moviecountryicons.maps/icon.png",
-    "prevyeardl": 537470
+    "prevyeardl": 538459
   },
   {
     "id": "resource.images.moviegenrefanart.metrocity",
@@ -38346,9 +38346,9 @@
     ],
     "size": "21881KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 224912,
+    "downloads": 225323,
     "icon": "/images/addons/omega/resource.images.moviegenrefanart.metrocity/icon.png",
-    "prevyeardl": 224501
+    "prevyeardl": 224912
   },
   {
     "id": "resource.images.moviegenrefanart.panel",
@@ -38382,7 +38382,7 @@
     "nofanart": "true",
     "size": "13331KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 152533,
+    "downloads": 152807,
     "icons": [
       {
         "remotepath": "",
@@ -38390,7 +38390,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 152259
+    "prevyeardl": 152533
   },
   {
     "id": "resource.images.moviegenrefanart.wall-blue",
@@ -38428,7 +38428,7 @@
     "agetype": "new",
     "size": "30644KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 153600,
+    "downloads": 153874,
     "icons": [
       {
         "remotepath": "",
@@ -38436,7 +38436,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 153326
+    "prevyeardl": 153600
   },
   {
     "id": "resource.images.moviegenrefanart.wall-dark-grey",
@@ -38492,10 +38492,10 @@
     ],
     "size": "36825KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 263516,
+    "downloads": 263990,
     "icon": "/images/addons/omega/resource.images.moviegenrefanart.wall-dark-grey/icon.png",
     "snippet": "Dark grey wall style movie genre fanart backgrounds",
-    "prevyeardl": 263042
+    "prevyeardl": 263516
   },
   {
     "id": "resource.images.moviegenrefanart.wall-grey",
@@ -38538,7 +38538,7 @@
     "agetype": "new",
     "size": "29856KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 112972,
+    "downloads": 113178,
     "icons": [
       {
         "remotepath": "",
@@ -38546,7 +38546,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 112766
+    "prevyeardl": 112972
   },
   {
     "id": "resource.images.moviegenrefanart.wall-red",
@@ -38584,7 +38584,7 @@
     "agetype": "new",
     "size": "31108KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 110471,
+    "downloads": 110660,
     "icons": [
       {
         "remotepath": "",
@@ -38592,7 +38592,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 110282
+    "prevyeardl": 110471
   },
   {
     "id": "resource.images.moviegenreicons.arctic.zephyr",
@@ -38628,7 +38628,7 @@
     "nofanart": "true",
     "size": "188KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 203324,
+    "downloads": 203691,
     "icons": [
       {
         "remotepath": "",
@@ -38636,7 +38636,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 202957
+    "prevyeardl": 203324
   },
   {
     "id": "resource.images.moviegenreicons.coloured",
@@ -38670,7 +38670,7 @@
     "nofanart": "true",
     "size": "7064KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 901462,
+    "downloads": 901814,
     "icons": [
       {
         "remotepath": "",
@@ -38678,7 +38678,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 901110
+    "prevyeardl": 901462
   },
   {
     "id": "resource.images.moviegenreicons.filmstrip",
@@ -38712,7 +38712,7 @@
     "nofanart": "true",
     "size": "9494KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 136408,
+    "downloads": 136636,
     "icons": [
       {
         "remotepath": "",
@@ -38720,7 +38720,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 136180
+    "prevyeardl": 136408
   },
   {
     "id": "resource.images.moviegenreicons.filmstrip-hd.bw",
@@ -38760,7 +38760,7 @@
     "nofanart": "true",
     "size": "27316KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1013497,
+    "downloads": 1015306,
     "icons": [
       {
         "remotepath": "",
@@ -38768,7 +38768,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1011688
+    "prevyeardl": 1013497
   },
   {
     "id": "resource.images.moviegenreicons.filmstrip-hd.colour",
@@ -38808,7 +38808,7 @@
     "nofanart": "true",
     "size": "44060KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1099716,
+    "downloads": 1101636,
     "icons": [
       {
         "remotepath": "",
@@ -38816,7 +38816,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1097796
+    "prevyeardl": 1099716
   },
   {
     "id": "resource.images.moviegenreicons.grey",
@@ -38850,7 +38850,7 @@
     "nofanart": "true",
     "size": "4567KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 93390,
+    "downloads": 93567,
     "icons": [
       {
         "remotepath": "",
@@ -38858,7 +38858,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 93213
+    "prevyeardl": 93390
   },
   {
     "id": "resource.images.moviegenreicons.poster",
@@ -38892,7 +38892,7 @@
     "nofanart": "true",
     "size": "9513KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 168215,
+    "downloads": 168500,
     "icons": [
       {
         "remotepath": "",
@@ -38900,7 +38900,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 167930
+    "prevyeardl": 168215
   },
   {
     "id": "resource.images.moviegenreicons.transparent",
@@ -38934,7 +38934,7 @@
     "nofanart": "true",
     "size": "155KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 745927,
+    "downloads": 747304,
     "icons": [
       {
         "remotepath": "",
@@ -38942,7 +38942,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 744550
+    "prevyeardl": 745927
   },
   {
     "id": "resource.images.moviegenreicons.white",
@@ -38976,7 +38976,7 @@
     "nofanart": "true",
     "size": "770KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 128981,
+    "downloads": 129209,
     "icons": [
       {
         "remotepath": "",
@@ -38984,7 +38984,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 128753
+    "prevyeardl": 128981
   },
   {
     "id": "resource.images.moviegenreicons.xzener-flat",
@@ -39023,7 +39023,7 @@
     "nofanart": "true",
     "size": "12870KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 289626,
+    "downloads": 290286,
     "icons": [
       {
         "remotepath": "",
@@ -39031,7 +39031,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 288966
+    "prevyeardl": 289626
   },
   {
     "id": "resource.images.moviegenreicons.xzener-reflection",
@@ -39070,7 +39070,7 @@
     "nofanart": "true",
     "size": "19946KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 115950,
+    "downloads": 116164,
     "icons": [
       {
         "remotepath": "",
@@ -39078,7 +39078,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 115736
+    "prevyeardl": 115950
   },
   {
     "id": "resource.images.musicgenrefanart.coloured",
@@ -39112,7 +39112,7 @@
     "nofanart": "true",
     "size": "9685KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 175569,
+    "downloads": 175889,
     "icons": [
       {
         "remotepath": "",
@@ -39120,7 +39120,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 175249
+    "prevyeardl": 175569
   },
   {
     "id": "resource.images.musicgenreicons.grey",
@@ -39154,7 +39154,7 @@
     "nofanart": "true",
     "size": "4778KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1215357,
+    "downloads": 1215578,
     "icons": [
       {
         "remotepath": "",
@@ -39162,7 +39162,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1215136
+    "prevyeardl": 1215357
   },
   {
     "id": "resource.images.musicgenreicons.poster",
@@ -39196,7 +39196,7 @@
     "nofanart": "true",
     "size": "18914KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 814027,
+    "downloads": 814310,
     "icons": [
       {
         "remotepath": "",
@@ -39204,7 +39204,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 813744
+    "prevyeardl": 814027
   },
   {
     "id": "resource.images.musicgenreicons.text",
@@ -39238,7 +39238,7 @@
     "nofanart": "true",
     "size": "49696KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1272342,
+    "downloads": 1274819,
     "icons": [
       {
         "remotepath": "",
@@ -39246,7 +39246,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1269865
+    "prevyeardl": 1272342
   },
   {
     "id": "resource.images.recordlabels.white",
@@ -39281,7 +39281,7 @@
     "nofanart": "true",
     "size": "6663KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 13362229,
+    "downloads": 13377893,
     "icons": [
       {
         "remotepath": "",
@@ -39289,7 +39289,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 13346565
+    "prevyeardl": 13362229
   },
   {
     "id": "resource.images.retrospect",
@@ -39386,7 +39386,7 @@
     "agetype": "new",
     "size": "25482KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 175687,
+    "downloads": 175999,
     "icons": [
       {
         "remotepath": "",
@@ -39394,7 +39394,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 175375
+    "prevyeardl": 175687
   },
   {
     "id": "resource.images.skinbackgrounds.darkwood",
@@ -39432,7 +39432,7 @@
     "agetype": "new",
     "size": "16151KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 140631,
+    "downloads": 140863,
     "icons": [
       {
         "remotepath": "",
@@ -39440,7 +39440,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 140399
+    "prevyeardl": 140631
   },
   {
     "id": "resource.images.skinbackgrounds.diamond",
@@ -39478,7 +39478,7 @@
     "agetype": "new",
     "size": "33785KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 127864,
+    "downloads": 128082,
     "icons": [
       {
         "remotepath": "",
@@ -39486,7 +39486,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 127646
+    "prevyeardl": 127864
   },
   {
     "id": "resource.images.skinbackgrounds.metrocity",
@@ -39571,9 +39571,9 @@
     ],
     "size": "13856KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 198411,
+    "downloads": 198745,
     "icon": "/images/addons/omega/resource.images.skinbackgrounds.metrocity/icon.png",
-    "prevyeardl": 198077
+    "prevyeardl": 198411
   },
   {
     "id": "resource.images.skinbackgrounds.phenominence",
@@ -39611,7 +39611,7 @@
     "agetype": "new",
     "size": "18259KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 135955,
+    "downloads": 136194,
     "icons": [
       {
         "remotepath": "",
@@ -39619,7 +39619,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 135716
+    "prevyeardl": 135955
   },
   {
     "id": "resource.images.skinbackgrounds.silver",
@@ -39657,7 +39657,7 @@
     "agetype": "new",
     "size": "12676KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 105870,
+    "downloads": 106053,
     "icons": [
       {
         "remotepath": "",
@@ -39665,7 +39665,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 105687
+    "prevyeardl": 105870
   },
   {
     "id": "resource.images.skinbackgrounds.titanium",
@@ -39699,7 +39699,7 @@
     "nochangelog": "true",
     "size": "6144KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 477490,
+    "downloads": 478321,
     "icons": [
       {
         "remotepath": "",
@@ -39707,7 +39707,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 476659
+    "prevyeardl": 477490
   },
   {
     "id": "resource.images.skinbackgrounds.wallsquare",
@@ -39745,7 +39745,7 @@
     "agetype": "new",
     "size": "16523KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 111677,
+    "downloads": 111873,
     "icons": [
       {
         "remotepath": "",
@@ -39753,7 +39753,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 111481
+    "prevyeardl": 111677
   },
   {
     "id": "resource.images.skinbackgrounds.zigzag",
@@ -39791,7 +39791,7 @@
     "agetype": "new",
     "size": "25750KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 107919,
+    "downloads": 108117,
     "icons": [
       {
         "remotepath": "",
@@ -39799,7 +39799,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 107721
+    "prevyeardl": 107919
   },
   {
     "id": "resource.images.skinicons.boss",
@@ -39837,7 +39837,7 @@
     "agetype": "new",
     "size": "1908KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 117855,
+    "downloads": 118045,
     "icons": [
       {
         "remotepath": "",
@@ -39845,7 +39845,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 117665
+    "prevyeardl": 117855
   },
   {
     "id": "resource.images.skinicons.cd",
@@ -39883,7 +39883,7 @@
     "agetype": "new",
     "size": "2193KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 99523,
+    "downloads": 99697,
     "icons": [
       {
         "remotepath": "",
@@ -39891,7 +39891,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 99349
+    "prevyeardl": 99523
   },
   {
     "id": "resource.images.skinicons.classicwhite",
@@ -39929,7 +39929,7 @@
     "agetype": "new",
     "size": "1567KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 83964,
+    "downloads": 84096,
     "icons": [
       {
         "remotepath": "",
@@ -39937,7 +39937,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 83832
+    "prevyeardl": 83964
   },
   {
     "id": "resource.images.skinicons.darkwood",
@@ -39975,7 +39975,7 @@
     "agetype": "new",
     "size": "1777KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 95634,
+    "downloads": 95796,
     "icons": [
       {
         "remotepath": "",
@@ -39983,7 +39983,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 95472
+    "prevyeardl": 95634
   },
   {
     "id": "resource.images.skinicons.ring",
@@ -40021,7 +40021,7 @@
     "agetype": "new",
     "size": "1916KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 73900,
+    "downloads": 74024,
     "icons": [
       {
         "remotepath": "",
@@ -40029,7 +40029,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 73776
+    "prevyeardl": 73900
   },
   {
     "id": "resource.images.skinicons.silver",
@@ -40067,7 +40067,7 @@
     "agetype": "new",
     "size": "1824KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 80227,
+    "downloads": 80363,
     "icons": [
       {
         "remotepath": "",
@@ -40075,7 +40075,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 80091
+    "prevyeardl": 80227
   },
   {
     "id": "resource.images.skinicons.skyrim",
@@ -40113,7 +40113,7 @@
     "agetype": "new",
     "size": "1756KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 99837,
+    "downloads": 100002,
     "icons": [
       {
         "remotepath": "",
@@ -40121,7 +40121,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 99672
+    "prevyeardl": 99837
   },
   {
     "id": "resource.images.skinicons.squares",
@@ -40159,7 +40159,7 @@
     "agetype": "new",
     "size": "2220KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 91320,
+    "downloads": 91487,
     "icons": [
       {
         "remotepath": "",
@@ -40167,7 +40167,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 91153
+    "prevyeardl": 91320
   },
   {
     "id": "resource.images.skinicons.wide",
@@ -40202,7 +40202,7 @@
     "nochangelog": "true",
     "size": "3731KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 175400,
+    "downloads": 175684,
     "icons": [
       {
         "remotepath": "",
@@ -40210,7 +40210,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 175116
+    "prevyeardl": 175400
   },
   {
     "id": "resource.images.skinthemes.aeonmq",
@@ -40244,7 +40244,7 @@
     "nofanart": "true",
     "size": "74636KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 194759,
+    "downloads": 195115,
     "icons": [
       {
         "remotepath": "",
@@ -40252,7 +40252,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 194403
+    "prevyeardl": 194759
   },
   {
     "id": "resource.images.studios.coloured",
@@ -40374,7 +40374,7 @@
     "nofanart": "true",
     "size": "3415KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 137567,
+    "downloads": 137805,
     "icons": [
       {
         "remotepath": "",
@@ -40382,7 +40382,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 137329
+    "prevyeardl": 137567
   },
   {
     "id": "resource.images.weatherfanart.multi",
@@ -40416,7 +40416,7 @@
     "nofanart": "true",
     "size": "82012KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 3142636,
+    "downloads": 3145878,
     "icons": [
       {
         "remotepath": "",
@@ -40424,7 +40424,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 3139394
+    "prevyeardl": 3142636
   },
   {
     "id": "resource.images.weatherfanart.prairie",
@@ -40464,7 +40464,7 @@
     "nofanart": "true",
     "size": "5618KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1535927,
+    "downloads": 1537254,
     "icons": [
       {
         "remotepath": "",
@@ -40472,7 +40472,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1534600
+    "prevyeardl": 1535927
   },
   {
     "id": "resource.images.weatherfanart.single",
@@ -40511,7 +40511,7 @@
     "nofanart": "true",
     "size": "16359KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6504523,
+    "downloads": 6512224,
     "icons": [
       {
         "remotepath": "",
@@ -40519,7 +40519,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 6496822
+    "prevyeardl": 6504523
   },
   {
     "id": "resource.images.weathericons.3d-coloured",
@@ -40553,7 +40553,7 @@
     "nofanart": "true",
     "size": "434KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 216342,
+    "downloads": 216734,
     "icons": [
       {
         "remotepath": "",
@@ -40561,7 +40561,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 215950
+    "prevyeardl": 216342
   },
   {
     "id": "resource.images.weathericons.3d-white",
@@ -40595,7 +40595,7 @@
     "nofanart": "true",
     "size": "395KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 91762,
+    "downloads": 91925,
     "icons": [
       {
         "remotepath": "",
@@ -40603,7 +40603,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 91599
+    "prevyeardl": 91762
   },
   {
     "id": "resource.images.weathericons.animated",
@@ -40637,7 +40637,7 @@
     "nofanart": "true",
     "size": "2869KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1300900,
+    "downloads": 1302416,
     "icons": [
       {
         "remotepath": "",
@@ -40645,7 +40645,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1299384
+    "prevyeardl": 1300900
   },
   {
     "id": "resource.images.weathericons.cloud.animated",
@@ -40679,7 +40679,7 @@
     "nofanart": "true",
     "size": "35685KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 206770,
+    "downloads": 207137,
     "icons": [
       {
         "remotepath": "",
@@ -40687,7 +40687,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 206403
+    "prevyeardl": 206770
   },
   {
     "id": "resource.images.weathericons.coloured",
@@ -40721,7 +40721,7 @@
     "nofanart": "true",
     "size": "572KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 978345,
+    "downloads": 979579,
     "icons": [
       {
         "remotepath": "",
@@ -40729,7 +40729,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 977111
+    "prevyeardl": 978345
   },
   {
     "id": "resource.images.weathericons.flat",
@@ -40763,7 +40763,7 @@
     "nofanart": "true",
     "size": "117KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 82273,
+    "downloads": 82418,
     "icons": [
       {
         "remotepath": "",
@@ -40771,7 +40771,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 82128
+    "prevyeardl": 82273
   },
   {
     "id": "resource.images.weathericons.grey",
@@ -40805,7 +40805,7 @@
     "nofanart": "true",
     "size": "171KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 72622,
+    "downloads": 72757,
     "icons": [
       {
         "remotepath": "",
@@ -40813,7 +40813,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 72487
+    "prevyeardl": 72622
   },
   {
     "id": "resource.images.weathericons.hd.animated",
@@ -40847,7 +40847,7 @@
     "nofanart": "true",
     "size": "154696KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 426413,
+    "downloads": 427232,
     "icons": [
       {
         "remotepath": "",
@@ -40855,7 +40855,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 425594
+    "prevyeardl": 426413
   },
   {
     "id": "resource.images.weathericons.monstr",
@@ -40892,7 +40892,7 @@
     "nochangelog": "true",
     "size": "168KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 102898,
+    "downloads": 103087,
     "icons": [
       {
         "remotepath": "",
@@ -40900,7 +40900,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 102709
+    "prevyeardl": 102898
   },
   {
     "id": "resource.images.weathericons.outline",
@@ -40934,7 +40934,7 @@
     "nofanart": "true",
     "size": "94KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1359782,
+    "downloads": 1361816,
     "icons": [
       {
         "remotepath": "",
@@ -40942,7 +40942,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1357748
+    "prevyeardl": 1359782
   },
   {
     "id": "resource.images.weathericons.outline-hd",
@@ -40978,7 +40978,7 @@
     "nofanart": "true",
     "size": "379KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 510328,
+    "downloads": 511271,
     "icons": [
       {
         "remotepath": "",
@@ -40986,7 +40986,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 509385
+    "prevyeardl": 510328
   },
   {
     "id": "resource.images.weathericons.transparent",
@@ -41020,7 +41020,7 @@
     "nofanart": "true",
     "size": "839KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 193965,
+    "downloads": 194274,
     "icons": [
       {
         "remotepath": "",
@@ -41028,7 +41028,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 193656
+    "prevyeardl": 193965
   },
   {
     "id": "resource.images.weathericons.white",
@@ -41062,7 +41062,7 @@
     "nofanart": "true",
     "size": "69KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6771881,
+    "downloads": 6782023,
     "icons": [
       {
         "remotepath": "",
@@ -41070,7 +41070,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 6761739
+    "prevyeardl": 6771881
   },
   {
     "id": "resource.language.af_za",
@@ -44502,7 +44502,7 @@
     "nochangelog": "true",
     "size": "394KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 558501,
+    "downloads": 559607,
     "icons": [
       {
         "remotepath": "",
@@ -44510,7 +44510,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 557395
+    "prevyeardl": 558501
   },
   {
     "id": "resource.uisounds.amber",
@@ -44545,7 +44545,7 @@
     "nochangelog": "true",
     "size": "95KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2335296,
+    "downloads": 2337980,
     "icons": [
       {
         "remotepath": "",
@@ -44553,7 +44553,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 2332612
+    "prevyeardl": 2335296
   },
   {
     "id": "resource.uisounds.androidtv",
@@ -44589,7 +44589,7 @@
     "nochangelog": "true",
     "size": "57KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 611921,
+    "downloads": 612924,
     "icons": [
       {
         "remotepath": "",
@@ -44597,7 +44597,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 610918
+    "prevyeardl": 611921
   },
   {
     "id": "resource.uisounds.appletv",
@@ -44632,7 +44632,7 @@
     "nochangelog": "true",
     "size": "301KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 567735,
+    "downloads": 568607,
     "icons": [
       {
         "remotepath": "",
@@ -44640,7 +44640,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 566863
+    "prevyeardl": 567735
   },
   {
     "id": "resource.uisounds.apptv",
@@ -44674,7 +44674,7 @@
     "nofanart": "true",
     "size": "609KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1179623,
+    "downloads": 1182803,
     "icons": [
       {
         "remotepath": "",
@@ -44682,7 +44682,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1176443
+    "prevyeardl": 1179623
   },
   {
     "id": "resource.uisounds.backrow",
@@ -44717,7 +44717,7 @@
     "nochangelog": "true",
     "size": "151KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 143152,
+    "downloads": 143385,
     "icons": [
       {
         "remotepath": "",
@@ -44725,7 +44725,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 142919
+    "prevyeardl": 143152
   },
   {
     "id": "resource.uisounds.bursting-bubbles",
@@ -44760,7 +44760,7 @@
     "nochangelog": "true",
     "size": "29KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 169773,
+    "downloads": 170044,
     "icons": [
       {
         "remotepath": "",
@@ -44768,7 +44768,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 169502
+    "prevyeardl": 169773
   },
   {
     "id": "resource.uisounds.ellipsisui",
@@ -44813,9 +44813,9 @@
     ],
     "size": "417KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 603281,
+    "downloads": 604785,
     "icon": "/images/addons/omega/resource.uisounds.ellipsisui/icon.png",
-    "prevyeardl": 601777
+    "prevyeardl": 603281
   },
   {
     "id": "resource.uisounds.embuary",
@@ -44864,10 +44864,10 @@
     ],
     "size": "373KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1253355,
+    "downloads": 1256448,
     "icon": "/images/addons/omega/resource.uisounds.embuary/resources/icon.png",
     "snippet": "Embuary Sounds",
-    "prevyeardl": 1250262
+    "prevyeardl": 1253355
   },
   {
     "id": "resource.uisounds.fromashes",
@@ -44901,7 +44901,7 @@
     "nofanart": "true",
     "size": "212KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 321878,
+    "downloads": 322439,
     "icons": [
       {
         "remotepath": "",
@@ -44909,7 +44909,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 321317
+    "prevyeardl": 321878
   },
   {
     "id": "resource.uisounds.ftv",
@@ -44990,7 +44990,7 @@
     "agetype": "new",
     "size": "1500KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 124750,
+    "downloads": 124947,
     "icons": [
       {
         "remotepath": "",
@@ -44998,7 +44998,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 124553
+    "prevyeardl": 124750
   },
   {
     "id": "resource.uisounds.nebula",
@@ -45033,7 +45033,7 @@
     "nochangelog": "true",
     "size": "66KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 256401,
+    "downloads": 256810,
     "icons": [
       {
         "remotepath": "",
@@ -45041,7 +45041,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 255992
+    "prevyeardl": 256401
   },
   {
     "id": "resource.uisounds.rapier",
@@ -45074,7 +45074,7 @@
     "agetype": "new",
     "size": "2097KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 145968,
+    "downloads": 146241,
     "icons": [
       {
         "remotepath": "",
@@ -45082,7 +45082,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 145695
+    "prevyeardl": 145968
   },
   {
     "id": "resource.uisounds.refocus",
@@ -45116,7 +45116,7 @@
     "nochangelog": "true",
     "size": "118KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 130647,
+    "downloads": 130874,
     "icons": [
       {
         "remotepath": "",
@@ -45124,7 +45124,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 130420
+    "prevyeardl": 130647
   },
   {
     "id": "resource.uisounds.tetradui",
@@ -45173,10 +45173,10 @@
     ],
     "size": "2687KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 200186,
+    "downloads": 200526,
     "icon": "/images/addons/omega/resource.uisounds.tetradui/icon.png",
     "snippet": "TetradUI GUI sounds",
-    "prevyeardl": 199846
+    "prevyeardl": 200186
   },
   {
     "id": "resource.uisounds.titan.classic",
@@ -45215,7 +45215,7 @@
     "nochangelog": "true",
     "size": "261KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 139299,
+    "downloads": 139519,
     "icons": [
       {
         "remotepath": "",
@@ -45223,7 +45223,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 139079
+    "prevyeardl": 139299
   },
   {
     "id": "resource.uisounds.titan.modern",
@@ -45262,7 +45262,7 @@
     "nochangelog": "true",
     "size": "869KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 266969,
+    "downloads": 267368,
     "icons": [
       {
         "remotepath": "",
@@ -45270,7 +45270,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 266570
+    "prevyeardl": 266969
   },
   {
     "id": "resource.uisounds.transparency",
@@ -45304,7 +45304,7 @@
     "nofanart": "true",
     "size": "206KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 144270,
+    "downloads": 144493,
     "icons": [
       {
         "remotepath": "",
@@ -45312,7 +45312,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 144047
+    "prevyeardl": 144270
   },
   {
     "id": "resource.uisounds.xperience1080",
@@ -45347,7 +45347,7 @@
     "nochangelog": "true",
     "size": "84KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 234680,
+    "downloads": 235034,
     "icons": [
       {
         "remotepath": "",
@@ -45355,7 +45355,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 234326
+    "prevyeardl": 234680
   },
   {
     "id": "screensaver.asteroids",
@@ -45620,10 +45620,10 @@
     ],
     "size": "1610KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1109489,
+    "downloads": 1111199,
     "icon": "/images/addons/omega/screensaver.atv4/icon.png",
     "snippet": "Apple TV Screensavers in Kodi",
-    "prevyeardl": 1107779
+    "prevyeardl": 1109489
   },
   {
     "id": "screensaver.bing",
@@ -45692,10 +45692,10 @@
     ],
     "size": "1077KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 363622,
+    "downloads": 364159,
     "icon": "/images/addons/omega/screensaver.bing/resources/images/icon.png",
     "snippet": "Explore breathtaking images from the Bing homepage... ",
-    "prevyeardl": 363085
+    "prevyeardl": 363622
   },
   {
     "id": "screensaver.biogenesis",
@@ -46090,10 +46090,10 @@
     ],
     "size": "3330KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 191977,
+    "downloads": 192272,
     "icon": "/images/addons/omega/screensaver.kaster/resources/images/icon.png",
     "snippet": "A chromecast-like screensaver for Kodi",
-    "prevyeardl": 191682
+    "prevyeardl": 191977
   },
   {
     "id": "screensaver.matrixtrails",
@@ -48802,10 +48802,10 @@
     ],
     "size": "19KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 136584,
+    "downloads": 136801,
     "icon": "/images/addons/omega/screensaver.turnoff/resources/media/icon.png",
     "snippet": "Screensaver that turns your display off to save power",
-    "prevyeardl": 136367
+    "prevyeardl": 136584
   },
   {
     "id": "screensaver.unsplash",
@@ -48875,10 +48875,10 @@
     ],
     "size": "659KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 133357,
+    "downloads": 133545,
     "icon": "/images/addons/omega/screensaver.unsplash/resources/images/icon.png",
     "snippet": "Beautiful, free photos. Gifted by the world's most generous community of photographers.",
-    "prevyeardl": 133169
+    "prevyeardl": 133357
   },
   {
     "id": "screensaver.videosaver",
@@ -49058,10 +49058,10 @@
     ],
     "size": "1252KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 751784,
+    "downloads": 752989,
     "icon": "/images/addons/omega/script.adzapper/icon.png",
     "snippet": "Rezap to current channel after some time (advertisment)",
-    "prevyeardl": 750579
+    "prevyeardl": 751784
   },
   {
     "id": "script.aeon.tajo.helper",
@@ -49366,10 +49366,10 @@
     ],
     "size": "84KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 101346,
+    "downloads": 101483,
     "icon": "/images/addons/omega/script.audio.mixer/icon.png",
     "snippet": "Kodi Audio Mixer",
-    "prevyeardl": 101209
+    "prevyeardl": 101346
   },
   {
     "id": "script.audio.motherearth",
@@ -49991,10 +49991,10 @@
     "news": "- Python 3 conversion",
     "size": "47KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 23208,
+    "downloads": 23250,
     "icon": "/images/addons/omega/script.check.theme/resources/icon.png",
     "snippet": "MP3 theme check addon",
-    "prevyeardl": 23166
+    "prevyeardl": 23208
   },
   {
     "id": "script.commands",
@@ -50047,11 +50047,11 @@
     ],
     "size": "14KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 704524,
+    "downloads": 705895,
     "icon": "/images/addons/omega/script.commands/icon.png",
     "description": "Map multiple Kodi commands to one remote button. All availabe commands: https://kodi.wiki/view/List_of_built-in_functions",
     "snippet": "Map multiple Kodi commands to one remote button. All availabe commands: https://kodi.wiki/view/List_of_built-in_functions",
-    "prevyeardl": 703153
+    "prevyeardl": 704524
   },
   {
     "id": "script.common.plugin.cache",
@@ -50105,10 +50105,10 @@
     "description": "A common caching API for Kodi add-ons.",
     "size": "80KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 23540114,
+    "downloads": 23572265,
     "icon": "/images/addons/omega/script.common.plugin.cache/icon.png",
     "snippet": "A common caching API for Kodi add-ons.",
-    "prevyeardl": 23507963
+    "prevyeardl": 23540114
   },
   {
     "id": "script.copacetic.helper",
@@ -50288,11 +50288,11 @@
     ],
     "size": "766KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 212261,
+    "downloads": 212449,
     "icon": "/images/addons/omega/script.domoticz.scenes/resources/icon.png",
     "description": "Control Domoticz from Kodi",
     "snippet": "Control Domoticz from Kodi",
-    "prevyeardl": 212073
+    "prevyeardl": 212261
   },
   {
     "id": "script.easytv",
@@ -50421,10 +50421,10 @@
     ],
     "size": "575KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 10155064,
+    "downloads": 10173912,
     "icon": "/images/addons/omega/script.embuary.helper/resources/icon.png",
     "snippet": "Embuary Helper Script",
-    "prevyeardl": 10136216
+    "prevyeardl": 10155064
   },
   {
     "id": "script.embuary.info",
@@ -50489,10 +50489,10 @@
     ],
     "size": "812KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 10143294,
+    "downloads": 10163318,
     "icon": "/images/addons/omega/script.embuary.info/resources/icon.png",
     "snippet": "Embuary Info Script",
-    "prevyeardl": 10123270
+    "prevyeardl": 10143294
   },
   {
     "id": "script.extendedinfo",
@@ -50630,10 +50630,10 @@
     "news": "- get favourites using json-rpc instead of parsing the favourites.xml file\n- fix crash when no favourites exist",
     "size": "131KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6595489,
+    "downloads": 6604074,
     "icon": "/images/addons/omega/script.favourites/resources/icon.png",
     "snippet": "Favourites script",
-    "prevyeardl": 6586904
+    "prevyeardl": 6595489
   },
   {
     "id": "script.globalsearch",
@@ -50684,10 +50684,10 @@
     "news": "- add support for searching musicvideos by artist name\n- add support for originaltitle search\n- add support for tv show actors\n- add videoresolution flag",
     "size": "1179KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 14984549,
+    "downloads": 15000037,
     "icon": "/images/addons/omega/script.globalsearch/resources/icon.png",
     "snippet": "Search your library.",
-    "prevyeardl": 14969061
+    "prevyeardl": 14984549
   },
   {
     "id": "script.grab.fanart",
@@ -50739,10 +50739,10 @@
     ],
     "size": "84KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 753665,
+    "downloads": 755250,
     "icon": "/images/addons/omega/script.grab.fanart/resources/media/icon.png",
     "snippet": "Exposes fanart as skin properties for slideshows, etc",
-    "prevyeardl": 752080
+    "prevyeardl": 753665
   },
   {
     "id": "script.harmony.control",
@@ -50788,10 +50788,10 @@
     "source": "https://github.com/pkscout/script.harmony.control",
     "size": "128KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 392334,
+    "downloads": 393051,
     "icon": "/images/addons/omega/script.harmony.control/icon.png",
     "snippet": "Addon to send activity and remote commands via a Harmony Hub.",
-    "prevyeardl": 391617
+    "prevyeardl": 392334
   },
   {
     "id": "script.image.resource.select",
@@ -50836,10 +50836,10 @@
     "news": "- code refactor",
     "size": "31KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 13323638,
+    "downloads": 13342278,
     "icon": "/images/addons/omega/script.image.resource.select/resources/icon.png",
     "snippet": "Image resource selection addon",
-    "prevyeardl": 13304998
+    "prevyeardl": 13323638
   },
   {
     "id": "script.karmamole.helper",
@@ -51217,10 +51217,10 @@
     "source": "https://github.com/KODeKarnage/script.lazytv/",
     "size": "1491KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1244465,
+    "downloads": 1246426,
     "icon": "/images/addons/omega/script.lazytv/icon.png",
     "snippet": "LazyTV",
-    "prevyeardl": 1242504
+    "prevyeardl": 1244465
   },
   {
     "id": "script.litebox",
@@ -51554,10 +51554,10 @@
     ],
     "size": "339KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1363578,
+    "downloads": 1366152,
     "icon": "/images/addons/omega/script.metadata.editor/resources/icon.png",
     "snippet": "Metadata Editor Script",
-    "prevyeardl": 1361004
+    "prevyeardl": 1363578
   },
   {
     "id": "script.metamender",
@@ -51669,10 +51669,10 @@
     ],
     "size": "19KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 26804931,
+    "downloads": 26846525,
     "icon": "/images/addons/omega/script.module.addon.signals/icon.png",
     "snippet": "Inter-addon signalling",
-    "prevyeardl": 26763337
+    "prevyeardl": 26804931
   },
   {
     "id": "script.module.adobepass",
@@ -51715,10 +51715,10 @@
     ],
     "size": "16KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1732497,
+    "downloads": 1735711,
     "icon": "/images/addons/omega/script.module.adobepass/resources/icon.png",
     "snippet": "Simplify authentication to services that use adobe primetime (formely adobe pass)",
-    "prevyeardl": 1729283
+    "prevyeardl": 1732497
   },
   {
     "id": "script.module.arlo",
@@ -51761,10 +51761,10 @@
     ],
     "size": "33KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 467980,
+    "downloads": 468735,
     "icon": "/images/addons/omega/script.module.arlo/icon.png",
     "snippet": "Python module for interacting with Netgear's Arlo camera system.",
-    "prevyeardl": 467225
+    "prevyeardl": 467980
   },
   {
     "id": "script.module.arrow",
@@ -51808,10 +51808,10 @@
     ],
     "size": "68KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 23317204,
+    "downloads": 23359512,
     "icon": "/images/addons/omega/script.module.arrow/resources/icon.png",
     "snippet": "Better dates and times for Python",
-    "prevyeardl": 23274896
+    "prevyeardl": 23317204
   },
   {
     "id": "script.module.autocompletion",
@@ -51869,10 +51869,10 @@
     ],
     "size": "171KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 6192262,
+    "downloads": 6204354,
     "icon": "/images/addons/omega/script.module.autocompletion/icon.png",
     "snippet": "Module providing some AutoCompletion functions",
-    "prevyeardl": 6180170
+    "prevyeardl": 6192262
   },
   {
     "id": "script.module.backports.zoneinfo",
@@ -51916,10 +51916,10 @@
     ],
     "size": "23KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 36530336,
+    "downloads": 36555528,
     "icon": "/images/addons/omega/script.module.backports.zoneinfo/resources/icon.png",
     "snippet": "A concrete time zone implementation to support the IANA time zone database",
-    "prevyeardl": 36505144
+    "prevyeardl": 36530336
   },
   {
     "id": "script.module.beautifulsoup4",
@@ -51963,10 +51963,10 @@
     ],
     "size": "78KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 75013066,
+    "downloads": 75111948,
     "icon": "/images/addons/omega/script.module.beautifulsoup4/resources/icon.png",
     "snippet": "Screen-scraping library",
-    "prevyeardl": 74914184
+    "prevyeardl": 75013066
   },
   {
     "id": "script.module.blinker",
@@ -52010,10 +52010,10 @@
     ],
     "size": "18KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 200059,
+    "downloads": 200531,
     "icon": "/images/addons/omega/script.module.blinker/resources/icon.png",
     "snippet": "Fast, simple object-to-object and broadcast signaling",
-    "prevyeardl": 199587
+    "prevyeardl": 200059
   },
   {
     "id": "script.module.bossanova808",
@@ -52151,7 +52151,7 @@
     "nofanart": "true",
     "size": "105KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 774114,
+    "downloads": 775373,
     "icons": [
       {
         "remotepath": "",
@@ -52160,7 +52160,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Automatic exception collector",
-    "prevyeardl": 772855
+    "prevyeardl": 774114
   },
   {
     "id": "script.module.cachetools",
@@ -52203,10 +52203,10 @@
     ],
     "size": "15KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 75278,
+    "downloads": 75482,
     "icon": "/images/addons/omega/script.module.cachetools/icon.png",
     "snippet": "This module provides various memoizing collections and decorators, including variants of the Python Standard Library's...",
-    "prevyeardl": 75074
+    "prevyeardl": 75278
   },
   {
     "id": "script.module.certifi",
@@ -52250,10 +52250,10 @@
     ],
     "size": "158KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 160557801,
+    "downloads": 160722173,
     "icon": "/images/addons/omega/script.module.certifi/resources/icon.png",
     "snippet": "Certifi: Python SSL Certificates",
-    "prevyeardl": 160393429
+    "prevyeardl": 160557801
   },
   {
     "id": "script.module.chardet",
@@ -52297,10 +52297,10 @@
     ],
     "size": "199KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 159801320,
+    "downloads": 159964284,
     "icon": "/images/addons/omega/script.module.chardet/resources/icon.png",
     "snippet": "The Universal Character Encoding Detector",
-    "prevyeardl": 159638356
+    "prevyeardl": 159801320
   },
   {
     "id": "script.module.clouddrive.common",
@@ -52397,10 +52397,10 @@
     ],
     "size": "88KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 9908760,
+    "downloads": 9918001,
     "icon": "/images/addons/omega/script.module.codequick/resources/icon.png",
     "snippet": "Framework for creating kodi add-on's.",
-    "prevyeardl": 9899519
+    "prevyeardl": 9908760
   },
   {
     "id": "script.module.dateutil",
@@ -52459,10 +52459,10 @@
     ],
     "size": "324KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 53167725,
+    "downloads": 53232352,
     "icon": "/images/addons/omega/script.module.dateutil/icon.png",
     "snippet": "Extensions to the standard Python datetime module",
-    "prevyeardl": 53103098
+    "prevyeardl": 53167725
   },
   {
     "id": "script.module.defusedxml",
@@ -52506,10 +52506,10 @@
     ],
     "size": "32KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 18740028,
+    "downloads": 18758545,
     "icon": "/images/addons/omega/script.module.defusedxml/icon.png",
     "snippet": "defusedxml -- defusing XML bombs and other exploits",
-    "prevyeardl": 18721511
+    "prevyeardl": 18740028
   },
   {
     "id": "script.module.dropbox",
@@ -52551,7 +52551,7 @@
     "nochangelog": "true",
     "size": "651KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 5007109,
+    "downloads": 5014188,
     "icons": [
       {
         "remotepath": "",
@@ -52560,7 +52560,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Dropbox API",
-    "prevyeardl": 5000030
+    "prevyeardl": 5007109
   },
   {
     "id": "script.module.dropbox_auth",
@@ -52600,7 +52600,7 @@
     "nochangelog": "true",
     "size": "6KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 34426,
+    "downloads": 34469,
     "icons": [
       {
         "remotepath": "",
@@ -52609,7 +52609,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Dropbox Auth API",
-    "prevyeardl": 34383
+    "prevyeardl": 34426
   },
   {
     "id": "script.module.exifread",
@@ -52653,10 +52653,10 @@
     ],
     "size": "44KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 372340,
+    "downloads": 373034,
     "icon": "/images/addons/omega/script.module.exifread/icon.png",
     "snippet": "Read Exif metadata from tiff and jpeg files.",
-    "prevyeardl": 371646
+    "prevyeardl": 372340
   },
   {
     "id": "script.module.feedparser",
@@ -52700,10 +52700,10 @@
     ],
     "size": "85KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 630152,
+    "downloads": 630663,
     "icon": "/images/addons/omega/script.module.feedparser/resources/icon.png",
     "snippet": "Universal feed parser, handles RSS 0.9x, RSS 1.0, RSS 2.0, CDF, Atom 0.3, and Atom...",
-    "prevyeardl": 629641
+    "prevyeardl": 630152
   },
   {
     "id": "script.module.future",
@@ -52793,10 +52793,10 @@
     ],
     "size": "124KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 18588,
+    "downloads": 18619,
     "icon": "/images/addons/omega/script.module.google-api-core/icon.png",
     "snippet": "This library is not meant to stand-alone. Instead it defines common helpers used by all...",
-    "prevyeardl": 18557
+    "prevyeardl": 18588
   },
   {
     "id": "script.module.google-auth-httplib2",
@@ -52839,10 +52839,10 @@
     ],
     "size": "15KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 13276,
+    "downloads": 13304,
     "icon": "/images/addons/omega/script.module.google-auth-httplib2/icon.png",
     "snippet": "This library provides an httplib2 transport for google-auth.",
-    "prevyeardl": 13248
+    "prevyeardl": 13276
   },
   {
     "id": "script.module.google-auth-library",
@@ -52885,10 +52885,10 @@
     ],
     "size": "181KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 19277,
+    "downloads": 19313,
     "icon": "/images/addons/omega/script.module.google-auth-library/icon.png",
     "snippet": "This library simplifies using Google's various server-to-server authentication mechanisms to access Google APIs.",
-    "prevyeardl": 19241
+    "prevyeardl": 19277
   },
   {
     "id": "script.module.google-auth-oauthlib",
@@ -52931,10 +52931,10 @@
     ],
     "size": "25KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 14169,
+    "downloads": 14199,
     "icon": "/images/addons/omega/script.module.google-auth-oauthlib/icon.png",
     "snippet": "This library provides oauthlib integration with google-auth.",
-    "prevyeardl": 14139
+    "prevyeardl": 14169
   },
   {
     "id": "script.module.googleapi",
@@ -52975,7 +52975,7 @@
     "nofanart": "true",
     "size": "56KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 98560,
+    "downloads": 98744,
     "icons": [
       {
         "remotepath": "",
@@ -52984,7 +52984,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "Google API python classes and dependencies",
-    "prevyeardl": 98376
+    "prevyeardl": 98560
   },
   {
     "id": "script.module.html2text",
@@ -53028,10 +53028,10 @@
     ],
     "size": "80KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1400543,
+    "downloads": 1402539,
     "icon": "/images/addons/omega/script.module.html2text/icon.png",
     "snippet": "Turn HTML into equivalent Markdown-structured text",
-    "prevyeardl": 1398547
+    "prevyeardl": 1400543
   },
   {
     "id": "script.module.html5lib",
@@ -53075,10 +53075,10 @@
     ],
     "size": "286KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 25957145,
+    "downloads": 25986063,
     "icon": "/images/addons/omega/script.module.html5lib/icon.png",
     "snippet": "Standards-compliant library for parsing and serializing HTML documents and fragments in Python.",
-    "prevyeardl": 25928227
+    "prevyeardl": 25957145
   },
   {
     "id": "script.module.htmlement",
@@ -53123,10 +53123,10 @@
     ],
     "size": "15KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 9876222,
+    "downloads": 9886339,
     "icon": "/images/addons/omega/script.module.htmlement/resources/icon.png",
     "snippet": "Pure-Python HTML parser with ElementTree support.",
-    "prevyeardl": 9866105
+    "prevyeardl": 9876222
   },
   {
     "id": "script.module.httplib2",
@@ -53269,10 +53269,10 @@
     ],
     "size": "25KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 201525,
+    "downloads": 201572,
     "icon": "/images/addons/omega/script.module.ijson/resources/icon.png",
     "snippet": "Iterative JSON parser with standard Python iterator interfaces",
-    "prevyeardl": 201478
+    "prevyeardl": 201525
   },
   {
     "id": "script.module.imdbratings",
@@ -53532,10 +53532,10 @@
     ],
     "size": "10KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 11708024,
+    "downloads": 11716914,
     "icon": "/images/addons/omega/script.module.iso8601/resources/icon.png",
     "snippet": "Simple module to parse ISO 8601 dates",
-    "prevyeardl": 11699134
+    "prevyeardl": 11708024
   },
   {
     "id": "script.module.jurialmunkey",
@@ -53625,10 +53625,10 @@
     "news": "0.1.3:\n- Fix non-UTF-8 byte string decoding in Python 2.",
     "size": "23KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 99651014,
+    "downloads": 99765349,
     "icon": "/images/addons/omega/script.module.kodi-six/icon.png",
     "snippet": "Wrappers around Kodi Python API for seamless Python 2/3 compatibility",
-    "prevyeardl": 99536679
+    "prevyeardl": 99651014
   },
   {
     "id": "script.module.kutils",
@@ -53677,10 +53677,10 @@
     ],
     "size": "75KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 51603,
+    "downloads": 51748,
     "icon": "/images/addons/omega/script.module.kutils/resources/icon.png",
     "snippet": "Helper module for Kodi add-ons",
-    "prevyeardl": 51458
+    "prevyeardl": 51603
   },
   {
     "id": "script.module.libard",
@@ -53766,10 +53766,10 @@
     ],
     "size": "17KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 995294,
+    "downloads": 996523,
     "icon": "/images/addons/omega/script.module.libarte/resources/icon.png",
     "snippet": "This is a scraper for http://arte.tv.",
-    "prevyeardl": 994065
+    "prevyeardl": 995294
   },
   {
     "id": "script.module.libbr",
@@ -53812,10 +53812,10 @@
     ],
     "size": "23KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 531223,
+    "downloads": 531958,
     "icon": "/images/addons/omega/script.module.libbr/resources/icon.png",
     "snippet": "This is a scraper for the BR Mediathek (http://www.br.de/mediathek/video/index.html).",
-    "prevyeardl": 530488
+    "prevyeardl": 531223
   },
   {
     "id": "script.module.libmediathek4",
@@ -53858,10 +53858,10 @@
     ],
     "size": "21KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 3661030,
+    "downloads": 3665862,
     "icon": "/images/addons/omega/script.module.libmediathek4/resources/icon.png",
     "snippet": "Supplementary lib for Mediathek add-ons.",
-    "prevyeardl": 3656198
+    "prevyeardl": 3661030
   },
   {
     "id": "script.module.libwdr",
@@ -53904,10 +53904,10 @@
     ],
     "size": "19KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 445081,
+    "downloads": 445707,
     "icon": "/images/addons/omega/script.module.libwdr/resources/icon.png",
     "snippet": "This is a scraper for content of the German broadcaster \"WDR\".",
-    "prevyeardl": 444455
+    "prevyeardl": 445081
   },
   {
     "id": "script.module.libzdf",
@@ -53947,7 +53947,7 @@
     "nochangelog": "true",
     "size": "20KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1932141,
+    "downloads": 1934672,
     "icons": [
       {
         "remotepath": "",
@@ -53956,7 +53956,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "This is a scraper for the ZDF Mediathek (http://www.zdf.de).",
-    "prevyeardl": 1929610
+    "prevyeardl": 1932141
   },
   {
     "id": "script.module.livestreamer",
@@ -54000,10 +54000,10 @@
     ],
     "size": "215KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1451839,
+    "downloads": 1455027,
     "icon": "/images/addons/omega/script.module.livestreamer/icon.png",
     "snippet": "Livestreamer extracts streams from various services",
-    "prevyeardl": 1448651
+    "prevyeardl": 1451839
   },
   {
     "id": "script.module.m3u8",
@@ -54093,10 +54093,10 @@
     ],
     "size": "111KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 938190,
+    "downloads": 939941,
     "icon": "/images/addons/omega/script.module.mechanize/icon.png",
     "snippet": "Stateful programmatic web browsing in Python.",
-    "prevyeardl": 936439
+    "prevyeardl": 938190
   },
   {
     "id": "script.module.monotonic",
@@ -54139,10 +54139,10 @@
     ],
     "size": "15KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 459148,
+    "downloads": 459886,
     "icon": "/images/addons/omega/script.module.monotonic/icon.png",
     "snippet": "An implementation of time.monotonic() for Python 2 &amp; &lt; 3.3",
-    "prevyeardl": 458410
+    "prevyeardl": 459148
   },
   {
     "id": "script.module.mutagen",
@@ -54186,10 +54186,10 @@
     ],
     "size": "189KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 10259357,
+    "downloads": 10281622,
     "icon": "/images/addons/omega/script.module.mutagen/resources/icon.png",
     "snippet": "Library to handle audio metadata.",
-    "prevyeardl": 10237092
+    "prevyeardl": 10259357
   },
   {
     "id": "script.module.myconnpy",
@@ -54233,10 +54233,10 @@
     ],
     "size": "387KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 19113164,
+    "downloads": 19140297,
     "icon": "/images/addons/omega/script.module.myconnpy/resources/icon.png",
     "snippet": "MySQL driver written in Python",
-    "prevyeardl": 19086031
+    "prevyeardl": 19113164
   },
   {
     "id": "script.module.oauth2",
@@ -54281,10 +54281,10 @@
     ],
     "size": "19KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 20910,
+    "downloads": 20947,
     "icon": "/images/addons/omega/script.module.oauth2/icon.png",
     "snippet": "oAuth2 module",
-    "prevyeardl": 20873
+    "prevyeardl": 20910
   },
   {
     "id": "script.module.oauth2client",
@@ -54329,10 +54329,10 @@
     ],
     "size": "115KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 102883,
+    "downloads": 103098,
     "icon": "/images/addons/omega/script.module.oauth2client/icon.png",
     "snippet": "OAuth 2.0 client library",
-    "prevyeardl": 102668
+    "prevyeardl": 102883
   },
   {
     "id": "script.module.oauthlib",
@@ -54376,10 +54376,10 @@
     ],
     "size": "152KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 199359,
+    "downloads": 199827,
     "icon": "/images/addons/omega/script.module.oauthlib/resources/icon.png",
     "snippet": "A generic, spec-compliant, thorough implementation of the OAuth request-signing logic",
-    "prevyeardl": 198891
+    "prevyeardl": 199359
   },
   {
     "id": "script.module.pathtools",
@@ -54423,10 +54423,10 @@
     ],
     "size": "14KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 664693,
+    "downloads": 665896,
     "icon": "/images/addons/omega/script.module.pathtools/icon.png",
     "snippet": "Pathtools",
-    "prevyeardl": 663490
+    "prevyeardl": 664693
   },
   {
     "id": "script.module.phate89",
@@ -54469,10 +54469,10 @@
     ],
     "size": "15KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1639735,
+    "downloads": 1641547,
     "icon": "/images/addons/omega/script.module.phate89/resources/icon.png",
     "snippet": "Helper module",
-    "prevyeardl": 1637923
+    "prevyeardl": 1639735
   },
   {
     "id": "script.module.protobuf",
@@ -54515,9 +54515,9 @@
     ],
     "size": "178KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 179546,
+    "downloads": 179718,
     "icon": "/images/addons/omega/script.module.protobuf/resources/icon.png",
-    "prevyeardl": 179374
+    "prevyeardl": 179546
   },
   {
     "id": "script.module.pyaes",
@@ -54561,10 +54561,10 @@
     ],
     "size": "37KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 9468130,
+    "downloads": 9474220,
     "icon": "/images/addons/omega/script.module.pyaes/resources/icon.png",
     "snippet": "Pure-Python Implementation of the AES block-cipher and common modes of operation",
-    "prevyeardl": 9462040
+    "prevyeardl": 9468130
   },
   {
     "id": "script.module.pyamf",
@@ -54608,10 +54608,10 @@
     ],
     "size": "199KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 17549513,
+    "downloads": 17571043,
     "icon": "/images/addons/omega/script.module.pyamf/icon.png",
     "snippet": "PyAMF provides Action Message Format (AMF) support for Python that is compatible with the Adobe...",
-    "prevyeardl": 17527983
+    "prevyeardl": 17549513
   },
   {
     "id": "script.module.pyasn1",
@@ -54651,7 +54651,7 @@
     "nochangelog": "true",
     "size": "80KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 46828,
+    "downloads": 46957,
     "icons": [
       {
         "remotepath": "",
@@ -54660,7 +54660,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "This is a free and open source implementation of ASN.1 types and codecs as a...",
-    "prevyeardl": 46699
+    "prevyeardl": 46828
   },
   {
     "id": "script.module.pyasn1_modules",
@@ -54703,10 +54703,10 @@
     ],
     "size": "186KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 104504,
+    "downloads": 104821,
     "icon": "/images/addons/omega/script.module.pyasn1_modules/icon.png",
     "snippet": "The pyasn1-modules package contains a collection of ASN.1 data structures expressed as Python classes based...",
-    "prevyeardl": 104187
+    "prevyeardl": 104504
   },
   {
     "id": "script.module.pyhdhr",
@@ -54750,10 +54750,10 @@
     ],
     "size": "14KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 499992,
+    "downloads": 500898,
     "icon": "/images/addons/omega/script.module.pyhdhr/icon.png",
     "snippet": "A Python interface for the HDHomeRun JSON API",
-    "prevyeardl": 499086
+    "prevyeardl": 499992
   },
   {
     "id": "script.module.pyjwt",
@@ -54797,10 +54797,10 @@
     ],
     "size": "26KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2415502,
+    "downloads": 2417243,
     "icon": "/images/addons/omega/script.module.pyjwt/resources/icon.png",
     "snippet": "JSON Web Token implementation in Python",
-    "prevyeardl": 2413761
+    "prevyeardl": 2415502
   },
   {
     "id": "script.module.pylast",
@@ -54854,10 +54854,10 @@
     ],
     "size": "30KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 17211,
+    "downloads": 17245,
     "icon": "/images/addons/omega/script.module.pylast/icon.png",
     "snippet": "A Python interface to Last.fm and Libre.fm",
-    "prevyeardl": 17177
+    "prevyeardl": 17211
   },
   {
     "id": "script.module.pymysql",
@@ -54906,10 +54906,10 @@
     ],
     "size": "48KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 38015,
+    "downloads": 38085,
     "icon": "/images/addons/omega/script.module.pymysql/resources/icon.png",
     "snippet": "Pure Python MySQL Driver",
-    "prevyeardl": 37945
+    "prevyeardl": 38015
   },
   {
     "id": "script.module.pyparsing",
@@ -54953,10 +54953,10 @@
     ],
     "size": "105KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 7060353,
+    "downloads": 7061572,
     "icon": "/images/addons/omega/script.module.pyparsing/resources/icon.png",
     "snippet": "Classes and methods to define and execute parsing grammars",
-    "prevyeardl": 7059134
+    "prevyeardl": 7060353
   },
   {
     "id": "script.module.pyqrcode",
@@ -55000,10 +55000,10 @@
     ],
     "size": "64KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 22888132,
+    "downloads": 22920236,
     "icon": "/images/addons/omega/script.module.pyqrcode/icon.png",
     "snippet": "A Python interface to generate QR Code",
-    "prevyeardl": 22856028
+    "prevyeardl": 22888132
   },
   {
     "id": "script.module.pyrollbar",
@@ -55094,10 +55094,10 @@
     ],
     "size": "30KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 512377,
+    "downloads": 513152,
     "icon": "/images/addons/omega/script.module.pyscrypt/resources/icon.png",
     "snippet": "Pure-Python Implementation of the scrypt password-based key derivation function and scrypt file format library",
-    "prevyeardl": 511602
+    "prevyeardl": 512377
   },
   {
     "id": "script.module.pyserial",
@@ -55142,10 +55142,10 @@
     ],
     "size": "100KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 60023,
+    "downloads": 60115,
     "icon": "/images/addons/omega/script.module.pyserial/icon.png",
     "snippet": "Python serial port access library",
-    "prevyeardl": 59931
+    "prevyeardl": 60023
   },
   {
     "id": "script.module.pysocks",
@@ -55189,10 +55189,10 @@
     ],
     "size": "23KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4670451,
+    "downloads": 4677295,
     "icon": "/images/addons/omega/script.module.pysocks/icon.png",
     "snippet": "A SOCKS proxy client and wrapper for Python",
-    "prevyeardl": 4663607
+    "prevyeardl": 4670451
   },
   {
     "id": "script.module.pysubs2",
@@ -55236,10 +55236,10 @@
     ],
     "size": "39KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1509891,
+    "downloads": 1512069,
     "icon": "/images/addons/omega/script.module.pysubs2/icon.png",
     "snippet": "Provides pysubs2 library functionality for Kodi addons",
-    "prevyeardl": 1507713
+    "prevyeardl": 1509891
   },
   {
     "id": "script.module.python.twitch",
@@ -55290,10 +55290,10 @@
     "description": "python-twitch for Kodi is module for interaction with the Twitch.tv API based on python-twitch by ingwinlu.",
     "size": "99KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4045128,
+    "downloads": 4053305,
     "icon": "/images/addons/omega/script.module.python.twitch/resources/media/icon.png",
     "snippet": "Module for interaction with the Twitch.tv API",
-    "prevyeardl": 4036951
+    "prevyeardl": 4045128
   },
   {
     "id": "script.module.pytz",
@@ -55337,10 +55337,10 @@
     ],
     "size": "498KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 37260489,
+    "downloads": 37286305,
     "icon": "/images/addons/omega/script.module.pytz/resources/icon.png",
     "snippet": "World Timezone Definitions for Python.",
-    "prevyeardl": 37234673
+    "prevyeardl": 37260489
   },
   {
     "id": "script.module.pyxbmct",
@@ -55387,10 +55387,10 @@
     ],
     "size": "397KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 16295133,
+    "downloads": 16318175,
     "icon": "/images/addons/omega/script.module.pyxbmct/icon.png",
     "snippet": "PyXBMCt UI framework",
-    "prevyeardl": 16272091
+    "prevyeardl": 16295133
   },
   {
     "id": "script.module.qhue",
@@ -55432,7 +55432,7 @@
     "nochangelog": "true",
     "size": "23KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 194159,
+    "downloads": 194780,
     "icons": [
       {
         "remotepath": "",
@@ -55441,7 +55441,7 @@
     ],
     "icon": "/images/default-addon.webp",
     "snippet": "A very lightweight Python wrapper to the Philips Hue API",
-    "prevyeardl": 193538
+    "prevyeardl": 194159
   },
   {
     "id": "script.module.qrcode",
@@ -55485,10 +55485,10 @@
     ],
     "size": "32KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 11888855,
+    "downloads": 11889850,
     "icon": "/images/addons/omega/script.module.qrcode/icon.png",
     "snippet": "QR Code image generator",
-    "prevyeardl": 11887860
+    "prevyeardl": 11888855
   },
   {
     "id": "script.module.requests",
@@ -55532,10 +55532,10 @@
     ],
     "size": "65KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 166566745,
+    "downloads": 166740590,
     "icon": "/images/addons/omega/script.module.requests/resources/icon.png",
     "snippet": "Requests is an elegant and simple HTTP library for Python, built for human beings.",
-    "prevyeardl": 166392900
+    "prevyeardl": 166566745
   },
   {
     "id": "script.module.requests_oauthlib",
@@ -55579,10 +55579,10 @@
     ],
     "size": "26KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 190216,
+    "downloads": 190650,
     "icon": "/images/addons/omega/script.module.requests_oauthlib/resources/icon.png",
     "snippet": "OAuthlib authentication support for Requests",
-    "prevyeardl": 189782
+    "prevyeardl": 190216
   },
   {
     "id": "script.module.requests-cache",
@@ -55626,10 +55626,10 @@
     ],
     "size": "27KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2387246,
+    "downloads": 2391349,
     "icon": "/images/addons/omega/script.module.requests-cache/icon.png",
     "snippet": "Persistent cache for requests library",
-    "prevyeardl": 2383143
+    "prevyeardl": 2387246
   },
   {
     "id": "script.module.routing",
@@ -55678,10 +55678,10 @@
     ],
     "size": "24KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 41550194,
+    "downloads": 41603076,
     "icon": "/images/addons/omega/script.module.routing/resources/icon.png",
     "snippet": "Routing module for plugins",
-    "prevyeardl": 41497312
+    "prevyeardl": 41550194
   },
   {
     "id": "script.module.sgmllib3k",
@@ -55724,10 +55724,10 @@
     ],
     "size": "12KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 779646,
+    "downloads": 780976,
     "icon": "/images/addons/omega/script.module.sgmllib3k/icon.png",
     "snippet": "Python 3 port of sgmllib",
-    "prevyeardl": 778316
+    "prevyeardl": 779646
   },
   {
     "id": "script.module.simple-requests",
@@ -55817,10 +55817,10 @@
     ],
     "size": "16KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 27414303,
+    "downloads": 27464186,
     "icon": "/images/addons/omega/script.module.simplecache/resources/icon.png",
     "snippet": "Provides a simple file- and memory based cache for Kodi addons",
-    "prevyeardl": 27364420
+    "prevyeardl": 27414303
   },
   {
     "id": "script.module.simpleeval",
@@ -55910,10 +55910,10 @@
     ],
     "size": "31KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 50260785,
+    "downloads": 50320340,
     "icon": "/images/addons/omega/script.module.simplejson/resources/icon.png",
     "snippet": "Simple, fast, extensible JSON encoder/decoder for Python",
-    "prevyeardl": 50201230
+    "prevyeardl": 50260785
   },
   {
     "id": "script.module.simpleplugin3",
@@ -56006,10 +56006,10 @@
     ],
     "size": "16KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 111857284,
+    "downloads": 111962760,
     "icon": "/images/addons/omega/script.module.six/resources/icon.png",
     "snippet": "Python 2 and 3 compatibility utilities",
-    "prevyeardl": 111751808
+    "prevyeardl": 111857284
   },
   {
     "id": "script.module.soupsieve",
@@ -56053,10 +56053,10 @@
     ],
     "size": "40KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 73750759,
+    "downloads": 73847069,
     "icon": "/images/addons/omega/script.module.soupsieve/resources/icon.png",
     "snippet": "A modern CSS selector implementation for Beautiful Soup.",
-    "prevyeardl": 73654449
+    "prevyeardl": 73750759
   },
   {
     "id": "script.module.srgssr",
@@ -56145,10 +56145,10 @@
     ],
     "size": "11KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 455359,
+    "downloads": 456098,
     "icon": "/images/addons/omega/script.module.sseclient/icon.png",
     "snippet": "Python client library for reading Server Sent Event streams.",
-    "prevyeardl": 454620
+    "prevyeardl": 455359
   },
   {
     "id": "script.module.t1mlib",
@@ -56195,10 +56195,10 @@
     ],
     "size": "17KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 11840288,
+    "downloads": 11855969,
     "icon": "/images/addons/omega/script.module.t1mlib/resources/icon.png",
     "snippet": "t1m Library Routines",
-    "prevyeardl": 11824607
+    "prevyeardl": 11840288
   },
   {
     "id": "script.module.tmdbsimple",
@@ -56247,10 +56247,10 @@
     ],
     "size": "51KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 479275,
+    "downloads": 479918,
     "icon": "/images/addons/omega/script.module.tmdbsimple/resources/icon.png",
     "snippet": "A wrapper for The Movie Database API v3",
-    "prevyeardl": 478632
+    "prevyeardl": 479275
   },
   {
     "id": "script.module.trakt",
@@ -56299,10 +56299,10 @@
     ],
     "size": "88KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 8976081,
+    "downloads": 8985533,
     "icon": "/images/addons/omega/script.module.trakt/icon.png",
     "snippet": "Python interface for the trakt.tv API",
-    "prevyeardl": 8966629
+    "prevyeardl": 8976081
   },
   {
     "id": "script.module.tubed.api",
@@ -56357,10 +56357,10 @@
     "description": "The Tubed API module provides a convenient way to access YouTube's Data API in Kodi 19+",
     "size": "455KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1052297,
+    "downloads": 1053930,
     "icon": "/images/addons/omega/script.module.tubed.api/resources/media/icon.png",
     "snippet": "A module to access YouTube's Data API",
-    "prevyeardl": 1050664
+    "prevyeardl": 1052297
   },
   {
     "id": "script.module.tvdbsimple",
@@ -56403,10 +56403,10 @@
     ],
     "size": "26KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 985376,
+    "downloads": 986732,
     "icon": "/images/addons/omega/script.module.tvdbsimple/icon.png",
     "snippet": "tvdbsimple module",
-    "prevyeardl": 984020
+    "prevyeardl": 985376
   },
   {
     "id": "script.module.twitter",
@@ -56450,10 +56450,10 @@
     ],
     "size": "55KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 39731,
+    "downloads": 39829,
     "icon": "/images/addons/omega/script.module.twitter/icon.png",
     "snippet": "An API and command-line toolset for Twitter (twitter.com)",
-    "prevyeardl": 39633
+    "prevyeardl": 39731
   },
   {
     "id": "script.module.typing_extensions",
@@ -56497,10 +56497,10 @@
     ],
     "size": "38KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 24899498,
+    "downloads": 24943167,
     "icon": "/images/addons/omega/script.module.typing_extensions/resources/icon.png",
     "snippet": "Backported and Experimental Type Hints for Python 3.7+",
-    "prevyeardl": 24855829
+    "prevyeardl": 24899498
   },
   {
     "id": "script.module.tzdata",
@@ -56544,10 +56544,10 @@
     ],
     "size": "347KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 39641117,
+    "downloads": 39675073,
     "icon": "/images/addons/omega/script.module.tzdata/resources/icon.png",
     "snippet": "Provider of IANA time zone data",
-    "prevyeardl": 39607161
+    "prevyeardl": 39641117
   },
   {
     "id": "script.module.tzlocal",
@@ -56591,10 +56591,10 @@
     ],
     "size": "20KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 39731623,
+    "downloads": 39767603,
     "icon": "/images/addons/omega/script.module.tzlocal/resources/icon.png",
     "snippet": "tzinfo object for the local timezone",
-    "prevyeardl": 39695643
+    "prevyeardl": 39731623
   },
   {
     "id": "script.module.unidecode",
@@ -56638,10 +56638,10 @@
     ],
     "size": "232KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 50486304,
+    "downloads": 50553353,
     "icon": "/images/addons/omega/script.module.unidecode/resources/icon.png",
     "snippet": "ASCII transliterations of Unicode text",
-    "prevyeardl": 50419255
+    "prevyeardl": 50486304
   },
   {
     "id": "script.module.uritemplate",
@@ -56685,10 +56685,10 @@
     ],
     "size": "20KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 126320,
+    "downloads": 126589,
     "icon": "/images/addons/omega/script.module.uritemplate/icon.png",
     "snippet": "URItemplates python module",
-    "prevyeardl": 126051
+    "prevyeardl": 126320
   },
   {
     "id": "script.module.urllib3",
@@ -56779,10 +56779,10 @@
     ],
     "size": "73KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 663841,
+    "downloads": 665038,
     "icon": "/images/addons/omega/script.module.watchdog/icon.png",
     "snippet": "Watchdog",
-    "prevyeardl": 662644
+    "prevyeardl": 663841
   },
   {
     "id": "script.module.web-pdb",
@@ -56888,10 +56888,10 @@
     ],
     "size": "17KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 25336713,
+    "downloads": 25364668,
     "icon": "/images/addons/omega/script.module.webencodings/icon.png",
     "snippet": "This is a Python implementation of the WHATWG Encoding standard.",
-    "prevyeardl": 25308758
+    "prevyeardl": 25336713
   },
   {
     "id": "script.module.websocket",
@@ -56935,10 +56935,10 @@
     ],
     "size": "44KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 41352630,
+    "downloads": 41378940,
     "icon": "/images/addons/omega/script.module.websocket/resources/icon.png",
     "snippet": "WebSocket client for Python with low level API options",
-    "prevyeardl": 41326320
+    "prevyeardl": 41352630
   },
   {
     "id": "script.module.win_inet_pton",
@@ -56983,10 +56983,10 @@
     ],
     "size": "9KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 31262,
+    "downloads": 31327,
     "icon": "/images/addons/omega/script.module.win_inet_pton/icon.png",
     "snippet": "Native python inet_pton implementation on Windows (with ctypes)",
-    "prevyeardl": 31197
+    "prevyeardl": 31262
   },
   {
     "id": "script.module.ws4py",
@@ -57031,10 +57031,10 @@
     ],
     "size": "49KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1716716,
+    "downloads": 1719944,
     "icon": "/images/addons/omega/script.module.ws4py/resources/icon.png",
     "snippet": "WebSocket client and server library for Python 2 and 3 as well as PyPy.",
-    "prevyeardl": 1713488
+    "prevyeardl": 1716716
   },
   {
     "id": "script.module.xbmcswift2",
@@ -57083,10 +57083,10 @@
     ],
     "size": "45KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4757141,
+    "downloads": 4765502,
     "icon": "/images/addons/omega/script.module.xbmcswift2/icon.png",
     "snippet": "xbmcswift2 is a small framework to ease development of KODI addons.",
-    "prevyeardl": 4748780
+    "prevyeardl": 4757141
   },
   {
     "id": "script.module.xmltodict",
@@ -57130,10 +57130,10 @@
     ],
     "size": "17KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4459835,
+    "downloads": 4466216,
     "icon": "/images/addons/omega/script.module.xmltodict/icon.png",
     "snippet": "Makes working with XML feel like you are working with JSON",
-    "prevyeardl": 4453454
+    "prevyeardl": 4459835
   },
   {
     "id": "script.module.yaml",
@@ -57177,10 +57177,10 @@
     ],
     "size": "49KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2534156,
+    "downloads": 2535636,
     "icon": "/images/addons/omega/script.module.yaml/resources/icon.png",
     "snippet": "YAML parser and emitter for Python",
-    "prevyeardl": 2532676
+    "prevyeardl": 2534156
   },
   {
     "id": "script.module.youtube_channels",
@@ -57364,10 +57364,10 @@
     ],
     "size": "2745KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1766559,
+    "downloads": 1769861,
     "icon": "/images/addons/omega/script.motr/icon.png",
     "snippet": "Movies On The Run (MOTR) client for Kodi",
-    "prevyeardl": 1763257
+    "prevyeardl": 1766559
   },
   {
     "id": "script.moviequiz",
@@ -57615,10 +57615,10 @@
     "news": "- fix crash on timeout",
     "size": "224KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 4250107,
+    "downloads": 4260156,
     "icon": "/images/addons/omega/script.openweathermap.maps/resources/icon.png",
     "snippet": "Weather maps from openweathermap.org",
-    "prevyeardl": 4240058
+    "prevyeardl": 4250107
   },
   {
     "id": "script.playalbum",
@@ -57663,10 +57663,10 @@
     "news": "- code refactor",
     "size": "65KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 318266,
+    "downloads": 318925,
     "icon": "/images/addons/omega/script.playalbum/resources/icon.png",
     "snippet": "Play Album Script",
-    "prevyeardl": 317607
+    "prevyeardl": 318266
   },
   {
     "id": "script.playrandomvideos",
@@ -57716,10 +57716,10 @@
     ],
     "size": "30KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 748212,
+    "downloads": 749514,
     "icon": "/images/addons/omega/script.playrandomvideos/icon.png",
     "snippet": "Plays random videos from all sorts of lists.",
-    "prevyeardl": 746910
+    "prevyeardl": 748212
   },
   {
     "id": "script.plex",
@@ -57786,10 +57786,10 @@
     ],
     "size": "2506KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 5216018,
+    "downloads": 5225631,
     "icon": "/images/addons/omega/script.plex/icon.png",
     "snippet": "Plex for Kodi",
-    "prevyeardl": 5206405
+    "prevyeardl": 5216018
   },
   {
     "id": "script.plexmod",
@@ -57940,10 +57940,10 @@
     "news": "Version 1.2.0 (2021-05-10)\n- Camera support (view picture of HA camera's)\n- Fan support (toggle)\n- Fixed issue: Crash when friendly name is not available\n- Fixed issue: Persons state not visible\n- Translations: Updated NL with some items previously not translated\n\t\t",
     "size": "1209KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 769601,
+    "downloads": 770772,
     "icon": "/images/addons/omega/script.program.homeassistant/icon.png",
     "snippet": "Home Assistant Kodi Addon",
-    "prevyeardl": 768430
+    "prevyeardl": 769601
   },
   {
     "id": "script.program.quicksync",
@@ -58239,10 +58239,10 @@
     ],
     "size": "87KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 300401,
+    "downloads": 300941,
     "icon": "/images/addons/omega/script.reset_watchedstate/resources/icon.png",
     "snippet": "Resets the watched-state and the lastplayed-date",
-    "prevyeardl": 299861
+    "prevyeardl": 300401
   },
   {
     "id": "script.rss.editor",
@@ -58291,10 +58291,10 @@
     "news": "- fix broken ok and yesno dialogs\n- skin improvements",
     "size": "66KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1214363,
+    "downloads": 1216505,
     "icon": "/images/addons/omega/script.rss.editor/icon.png",
     "snippet": "A Script for editing Kodi's built in RSS Ticker",
-    "prevyeardl": 1212221
+    "prevyeardl": 1214363
   },
   {
     "id": "script.service.checkpreviousepisode",
@@ -58536,10 +58536,10 @@
     ],
     "size": "441KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 196508,
+    "downloads": 196755,
     "icon": "/images/addons/omega/script.service.hyperion-control/resources/icon.png",
     "snippet": "Control Hyperion Ambilight",
-    "prevyeardl": 196261
+    "prevyeardl": 196508
   },
   {
     "id": "script.service.janitor",
@@ -58603,10 +58603,10 @@
     ],
     "size": "591KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 693810,
+    "downloads": 695032,
     "icon": "/images/addons/omega/script.service.janitor/resources/icon.png",
     "snippet": "Regularly deletes old movies, TV show episodes and music videos",
-    "prevyeardl": 692588
+    "prevyeardl": 693810
   },
   {
     "id": "script.service.latestrating",
@@ -58891,10 +58891,10 @@
     ],
     "size": "239KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1881592,
+    "downloads": 1885134,
     "icon": "/images/addons/omega/script.skin.helper.colorpicker/resources/icon.png",
     "snippet": "Colorpicker for Kodi Skins. Part of Skin Helper Suite",
-    "prevyeardl": 1878050
+    "prevyeardl": 1881592
   },
   {
     "id": "script.skin.info.service",
@@ -59080,10 +59080,10 @@
     "description": "Add-on for skins to provide simple managing and listing of user shortcuts (requires skin support)",
     "size": "524KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 18466895,
+    "downloads": 18498728,
     "icon": "/images/addons/omega/script.skinshortcuts/resources/media/icon.png",
     "snippet": "Add-on for skins to provide simple managing and listing of user shortcuts (requires skin support)",
-    "prevyeardl": 18435062
+    "prevyeardl": 18466895
   },
   {
     "id": "script.skinvariables",
@@ -59251,10 +59251,10 @@
     "source": "https://github.com/pkscout/script.speedfaninfo",
     "size": "216KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 361047,
+    "downloads": 361586,
     "icon": "/images/addons/omega/script.speedfaninfo/icon.png",
     "snippet": "Display information from your SpeedFan log.",
-    "prevyeardl": 360508
+    "prevyeardl": 361047
   },
   {
     "id": "script.speedtester",
@@ -59648,10 +59648,10 @@
     ],
     "size": "89KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2467513,
+    "downloads": 2470457,
     "icon": "/images/addons/omega/script.toolbox/resources/icon.png",
     "snippet": "ToolBox Script",
-    "prevyeardl": 2464569
+    "prevyeardl": 2467513
   },
   {
     "id": "script.trakt",
@@ -59779,10 +59779,10 @@
     ],
     "size": "1199KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 566426,
+    "downloads": 567450,
     "icon": "/images/addons/omega/script.transmission/icon.png",
     "snippet": "A client for the popular Transmission BitTorrent application",
-    "prevyeardl": 565402
+    "prevyeardl": 566426
   },
   {
     "id": "script.tubecast",
@@ -59858,10 +59858,10 @@
     "disclaimer": "这不是一个完整的chromecast实现，将来也不会。只要谷歌在Youtube应用程序中保持与cast v1协议的向后兼容性，它就可以工作。深受Leapcast和gotubecast项目的启发",
     "size": "1376KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 887505,
+    "downloads": 888892,
     "icon": "/images/addons/omega/script.tubecast/resources/img/icon.png",
     "snippet": "Cast videos from the Youtube application to Kodi",
-    "prevyeardl": 886118
+    "prevyeardl": 887505
   },
   {
     "id": "script.tvmaze.integration",
@@ -59976,10 +59976,10 @@
     "news": "1.2.1:\n- Fixed compatibility with Kodi 20 \"Nexus\".",
     "size": "368KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 532211,
+    "downloads": 533115,
     "icon": "/images/addons/omega/script.tvmaze.scrobbler/resources/images/icon.png",
     "snippet": "TVmaze Tracker/Scrobbler for Kodi Mediacenter",
-    "prevyeardl": 531307
+    "prevyeardl": 532211
   },
   {
     "id": "script.video.bgtime_tv",
@@ -60037,10 +60037,10 @@
     ],
     "size": "870KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 800998,
+    "downloads": 802227,
     "icon": "/images/addons/omega/script.video.bgtime_tv/resources/icon.png",
     "snippet": "Video addon for BGTime.TV - bgtime.tv",
-    "prevyeardl": 799769
+    "prevyeardl": 800998
   },
   {
     "id": "script.video.nfl.gamepass",
@@ -60133,10 +60133,10 @@
     ],
     "size": "308KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 205708,
+    "downloads": 206300,
     "icon": "/images/addons/omega/script.video.nfl.gamepass/resources/art/icon.png",
     "snippet": "NFL Game Pass",
-    "prevyeardl": 205116
+    "prevyeardl": 205708
   },
   {
     "id": "script.video.randomtv",
@@ -60198,10 +60198,10 @@
     ],
     "size": "50KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 575594,
+    "downloads": 576516,
     "icon": "/images/addons/omega/script.video.randomtv/resources/icon.png",
     "snippet": "RandomTV",
-    "prevyeardl": 574672
+    "prevyeardl": 575594
   },
   {
     "id": "script.wadeysay",
@@ -60575,10 +60575,10 @@
     "news": "2.0.20\n- fixed error when trying to display message about missing library\n\n2.0.19\n- added support for Kodi 19 (Matrix)\n\n2.0.18\n- fixed support for windows 32bit after last version bump\n\n2.0.17\n- add support for windows 64bit\n\n2.0.16\n- fixed detection of arm64 android platform and download the right shared library for it\n\n2.0.15\n- rebrand from XBMC Boblight to Kodi Boblight\n- added tvos support\n    ",
     "size": "127KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 366833,
+    "downloads": 367520,
     "icon": "/images/addons/omega/script.xbmc.boblight/icon.png",
     "snippet": "Connect Kodi output to boblight.",
-    "prevyeardl": 366146
+    "prevyeardl": 366833
   },
   {
     "id": "script.xbmc.lcdproc",
@@ -60879,10 +60879,10 @@
     "source": "https://github.com/jbinkley60/service.autostop",
     "size": "183KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 317159,
+    "downloads": 317737,
     "icon": "/images/addons/omega/service.autostop/resources/icon.png",
     "snippet": "Automatically gives you better control over paused and playing media.",
-    "prevyeardl": 316581
+    "prevyeardl": 317159
   },
   {
     "id": "service.autosubs",
@@ -61005,10 +61005,10 @@
     "news": "Version 0.1.6\n- fixed so it addon imports work properly\n- updated settings to new Kodi format\n    ",
     "size": "54KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1080082,
+    "downloads": 1081937,
     "icon": "/images/addons/omega/service.cronxbmc/resources/images/icon.png",
     "snippet": "A customizable Cron timer for Kodi. ",
-    "prevyeardl": 1078227
+    "prevyeardl": 1080082
   },
   {
     "id": "service.crosswatch",
@@ -61387,10 +61387,10 @@
     "news": "v1.1.2\n- Support json.loads for both less python 3.9 and newer\n\nv1.1.1\n- Fix monitor class being used incorrectly so addon can start\n\nv1.1.0\n- Update dependencies\n- Enable virtual filesystems nby fixing py3 unicode issues\n- Update abortRequested() API calls\n\nv1.0.0\n- Remove script.module.pathtools and script.module.watchdog so they are correctly referenced upstream\n\nv0.9.8\n- convert addon to work on py3\n\nv0.9.7\n- increased number of possible custom sources to 10\n        ",
     "size": "47KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 707007,
+    "downloads": 708315,
     "icon": "/images/addons/omega/service.librarywatchdog/icon.png",
     "snippet": "Instant library update on file system changes",
-    "prevyeardl": 705699
+    "prevyeardl": 707007
   },
   {
     "id": "service.listenbrainz",
@@ -61435,10 +61435,10 @@
     ],
     "size": "47KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 191675,
+    "downloads": 192035,
     "icon": "/images/addons/omega/service.listenbrainz/resources/icon.png",
     "snippet": "ListenBrainz listener",
-    "prevyeardl": 191315
+    "prevyeardl": 191675
   },
   {
     "id": "service.loopz",
@@ -61530,10 +61530,10 @@
     "news": "* Added: Option to navigate to the Home screen after locking.",
     "size": "22KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 313687,
+    "downloads": 314256,
     "icon": "/images/addons/omega/service.master.lock/resources/media/icon.png",
     "snippet": "Simple service that engages the Master Lock (if Kodi has one) when the screensaver starts.",
-    "prevyeardl": 313118
+    "prevyeardl": 313687
   },
   {
     "id": "service.mdblist-scrobbler",
@@ -61670,10 +61670,10 @@
     ],
     "size": "1082KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 237472,
+    "downloads": 237874,
     "icon": "/images/addons/omega/service.partymode.autostart/resources/icon.png",
     "snippet": "PartyMode Autostart",
-    "prevyeardl": 237070
+    "prevyeardl": 237472
   },
   {
     "id": "service.projcontrol",
@@ -61817,10 +61817,10 @@
     "news": "- updates for kodi v19",
     "size": "132KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 337600,
+    "downloads": 338263,
     "icon": "/images/addons/omega/service.scrobbler.lastfm/resources/icon.png",
     "snippet": "Last.fm scrobbler",
-    "prevyeardl": 336937
+    "prevyeardl": 337600
   },
   {
     "id": "service.scrobbler.librefm",
@@ -61865,10 +61865,10 @@
     "news": "- changes for kodi v19",
     "size": "83KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 291272,
+    "downloads": 291823,
     "icon": "/images/addons/omega/service.scrobbler.librefm/resources/icon.png",
     "snippet": "Scrobble service for libre.fm",
-    "prevyeardl": 290721
+    "prevyeardl": 291272
   },
   {
     "id": "service.seenr",
@@ -62083,10 +62083,10 @@
     ],
     "size": "45KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 212395,
+    "downloads": 212800,
     "icon": "/images/addons/omega/service.stinger.notification/icon.png",
     "snippet": "This add-on notifies you of stinger scenes in the current movie, popping up a notification...",
-    "prevyeardl": 211990
+    "prevyeardl": 212395
   },
   {
     "id": "service.subsmangler",
@@ -62242,10 +62242,10 @@
     "source": "https://github.com/highlandr/service.subtitles.legendasdivx",
     "size": "118KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1002759,
+    "downloads": 1004360,
     "icon": "/images/addons/omega/service.subtitles.legendasdivx/icon.png",
     "snippet": "LegendasDivx.com - Search and Download Subtitles",
-    "prevyeardl": 1001158
+    "prevyeardl": 1002759
   },
   {
     "id": "service.subtitles.napiprojekt",
@@ -62588,10 +62588,10 @@
     "source": "https://github.com/highlandr/service.subtitles.pipocas",
     "size": "71KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 647660,
+    "downloads": 648671,
     "icon": "/images/addons/omega/service.subtitles.pipocas/icon.png",
     "snippet": "Pipocas.tv",
-    "prevyeardl": 646649
+    "prevyeardl": 647660
   },
   {
     "id": "service.subtitles.rvm.addic7ed",
@@ -62715,9 +62715,9 @@
     "news": "V2.0.1 (2023-05-14)\n- fixed: function was removed in Kodi 20\n\nV2.0.0 (2020-04-18)\n- Ported to python 3.0 for Kodi 19\n\nV1.0.5 (2014-12-24)\n- fixed: can't get subtitles by title because website closed\n\nV1.0.4 (2014-07-13)\n- reduce unneeded coding convertion to download faster\n\nV1.0.3 (2014-06-27)\n- added search subtitles by title\n\nV1.0.2 (2014-04-09)\n- added setting to save subtitles as UTF-8\n- added setting for Simplified and Traditional conversion\n- changed to use zlib to decompress incomplete zipped subtitle\n\nV1.0.1 (2013-12-05)\n- fixed to show language flag\n\nV1.0.0 (2013-12-04)\n- move the service out of XBMC Subtitles\n        ",
     "size": "604KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1420274,
+    "downloads": 1423316,
     "icon": "/images/addons/omega/service.subtitles.shooter/icon.png",
-    "prevyeardl": 1417232
+    "prevyeardl": 1420274
   },
   {
     "id": "service.subtitles.subdivx",
@@ -62763,10 +62763,10 @@
     ],
     "size": "34KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1237830,
+    "downloads": 1239615,
     "icon": "/images/addons/omega/service.subtitles.subdivx/resources/icon.png",
     "snippet": "Subdivx.com",
-    "prevyeardl": 1236045
+    "prevyeardl": 1237830
   },
   {
     "id": "service.subtitles.subdl",
@@ -62864,10 +62864,10 @@
     ],
     "size": "181KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 2819842,
+    "downloads": 2824589,
     "icon": "/images/addons/omega/service.subtitles.subsceneplus/logo.png",
     "snippet": "Subscene.com Subtitles",
-    "prevyeardl": 2815095
+    "prevyeardl": 2819842
   },
   {
     "id": "service.subtitles.subtis",
@@ -63006,10 +63006,10 @@
     ],
     "size": "85KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1573821,
+    "downloads": 1576003,
     "icon": "/images/addons/omega/service.subtitles.supersubtitles/icon.png",
     "snippet": "Super Subtitles",
-    "prevyeardl": 1571639
+    "prevyeardl": 1573821
   },
   {
     "id": "service.subtitles.thunder",
@@ -64706,6 +64706,112 @@
     "prevyeardl": 58046
   },
   {
+    "id": "skin.unity",
+    "addonid": "skin.unity",
+    "name": "Unity",
+    "slug": "skin.unity",
+    "version": "0.21.9",
+    "authors": [
+      {
+        "name": "Eddage",
+        "slug": "eddage",
+        "icon": "/images/authors/eddage.webp"
+      },
+      {
+        "name": "Bumpaneer",
+        "slug": "bumpaneer",
+        "icon": "/images/authors/bumpaneer.webp"
+      },
+      {
+        "name": "ddadam",
+        "slug": "ddadam",
+        "icon": "/images/authors/ddadam.webp"
+      }
+    ],
+    "platforms": [
+      {
+        "platform": "all",
+        "path": "http://ftp.halifax.rwth-aachen.de/xbmc/addons/omega/skin.unity/skin.unity-0.21.9.zip",
+        "statspath": "/addons/omega/skin.unity/skin.unity-0.21.9.zip"
+      }
+    ],
+    "categories": [
+      {
+        "name": "Skins",
+        "slug": "skins",
+        "icon": "/images/categories/skins.webp"
+      }
+    ],
+    "firstseen": "2026-11-29T09:51:24.920Z",
+    "agetype": "new",
+    "license": "GNU GENERAL PUBLIC LICENSE. Version 2, June 1991",
+    "forum": "https://forum.kodi.tv/forumdisplay.php?fid=244",
+    "source": "https://github.com/ddadam/skin.unity",
+    "icons": [
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/icon.png",
+        "remotepath": "resources/icon.png"
+      }
+    ],
+    "fanarts": [
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/fanart.jpg",
+        "remotepath": "resources/fanart.jpg"
+      }
+    ],
+    "screenshots": [
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot01.jpg",
+        "remotepath": "resources/screenshot01.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot02.jpg",
+        "remotepath": "resources/screenshot02.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot03.jpg",
+        "remotepath": "resources/screenshot03.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot04.jpg",
+        "remotepath": "resources/screenshot04.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot05.jpg",
+        "remotepath": "resources/screenshot05.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot06.jpg",
+        "remotepath": "resources/screenshot06.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot07.jpg",
+        "remotepath": "resources/screenshot07.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot08.jpg",
+        "remotepath": "resources/screenshot08.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot09.jpg",
+        "remotepath": "resources/screenshot09.jpg"
+      },
+      {
+        "localpath": "/images/addons/omega/skin.unity/resources/screenshot10.jpg",
+        "remotepath": "resources/screenshot10.jpg"
+      }
+    ],
+    "summary": "A material skin for Kodi by Eddage",
+    "description": "Unity is an adaptation of Confluence based on a material design.",
+    "disclaimer": "更多关于皮肤的信息可以在KODI论坛上找到。",
+    "size": "4469KB",
+    "lastupdate": "2026-11-29T09:51:24.920Z",
+    "downloads": 0,
+    "prevyeardl": 0,
+    "icon": "/images/addons/omega/skin.unity/resources/icon.png",
+    "snippet": "A material skin for Kodi by Eddage"
+  },
+  {
     "id": "skin.xperience1080",
     "addonid": "skin.xperience1080",
     "name": "Xperience1080",
@@ -65040,10 +65146,10 @@
     ],
     "size": "122KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 968919,
+    "downloads": 970792,
     "icon": "/images/addons/omega/vfs.sacd/icon.png",
     "snippet": "Super Audio CD ISO image",
-    "prevyeardl": 967046
+    "prevyeardl": 968919
   },
   {
     "id": "vfs.sftp",
@@ -66111,7 +66217,7 @@
     "nochangelog": "true",
     "size": "1314KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 26602,
+    "downloads": 26660,
     "icons": [
       {
         "remotepath": "",
@@ -66121,7 +66227,7 @@
     "icon": "/images/default-addon.webp",
     "description": "Vortex Visualization from XBOX package",
     "snippet": "Vortex Visualization from XBOX package",
-    "prevyeardl": 26544
+    "prevyeardl": 26602
   },
   {
     "id": "visualization.waveform",
@@ -66260,10 +66366,10 @@
     ],
     "size": "75KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 9814987,
+    "downloads": 9827745,
     "icon": "/images/addons/omega/weather.gismeteo/icon.png",
     "snippet": "Gismeteo Weather Forecast. Real time weather and detailed forecast all round the world",
-    "prevyeardl": 9802229
+    "prevyeardl": 9814987
   },
   {
     "id": "weather.ha",
@@ -66662,7 +66768,7 @@
     "source": "https://github.com/abricot/webinterface.arch",
     "size": "2533KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1751004,
+    "downloads": 1753469,
     "icons": [
       {
         "remotepath": "",
@@ -66670,7 +66776,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1748539
+    "prevyeardl": 1751004
   },
   {
     "id": "webinterface.awxi",
@@ -66711,7 +66817,7 @@
     "nofanart": "true",
     "size": "2559KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1034736,
+    "downloads": 1036387,
     "icons": [
       {
         "remotepath": "",
@@ -66719,7 +66825,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1033085
+    "prevyeardl": 1034736
   },
   {
     "id": "webinterface.chorus",
@@ -66755,7 +66861,7 @@
     "forum": "http://forum.xbmc.org/showthread.php?tid=183451",
     "size": "8813KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1361621,
+    "downloads": 1363709,
     "icons": [
       {
         "remotepath": "",
@@ -66763,7 +66869,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 1359533
+    "prevyeardl": 1361621
   },
   {
     "id": "webinterface.hax",
@@ -66797,7 +66903,7 @@
     "source": "https://github.com/bailus/Hax",
     "size": "1118KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 874759,
+    "downloads": 876144,
     "icons": [
       {
         "remotepath": "",
@@ -66805,7 +66911,7 @@
       }
     ],
     "icon": "/images/default-addon.webp",
-    "prevyeardl": 873374
+    "prevyeardl": 874759
   },
   {
     "id": "webinterface.partymode",
@@ -66941,9 +67047,9 @@
     ],
     "size": "2198KB",
     "lastupdate": "2024-04-06T15:19:14.420Z",
-    "downloads": 1363700,
+    "downloads": 1365475,
     "icon": "/images/addons/omega/webinterface.tex/resources/icon.png",
     "snippet": "Modern web interface for Kodi",
-    "prevyeardl": 1361925
+    "prevyeardl": 1363700
   }
 ]
